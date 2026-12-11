@@ -33,3 +33,11 @@ def test_spain_config_keeps_remote_spain_and_europe_only():
                                           "Oulu", "Nordics?", "Nordic countries"]})
     titles = {j.title for j in kept}
     assert titles == {"Full Stack Engineer (Java/Angular)", "Software Engineer"}
+
+
+def test_salary_floor():
+    from radar.scoring import salary_eur
+    assert salary_eur("€45K – €55K") == (45000.0, 45000.0 + 10000.0)
+    assert salary_eur("up to 29K €") == (29000.0, 29000.0)
+    assert salary_eur("34.000 € - 38.000 €") == (34000.0, 38000.0)
+    assert salary_eur("CA$200K – CA$300K") is None

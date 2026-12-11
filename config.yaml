@@ -31,6 +31,24 @@ profile:
     - openai
     - ci/cd
     - playwright
+    # Lo que acredita el AI-200 y tu experiencia en EDNON
+    - azure openai
+    - azure ai
+    - ai foundry
+    - copilot studio
+    - entra id
+    - spring cloud
+    - oracle
+    - jenkins
+    - sonarqube
+    - tailwind
+    - openapi
+    - agentic
+    - n8n
+    # AZ-900 y el curso de Claude
+    - cloud
+    - claude
+    - anthropic
 
 # Roles are checked top to bottom; the first one whose keywords appear in the
 # job title wins. "weight" (0-1) says how much you want that role.
@@ -78,6 +96,10 @@ levels:
 keep_eligibility: [finland, europe, worldwide]
 
 min_score: 35
+
+# Salario mínimo (bruto anual en EUR). Si la oferta publica un salario por debajo, se descarta;
+# si paga bastante más, sube en la lista. Las que no publican salario se mantienen.
+min_salary_eur: 40000
 
 # An LLM (Claude) re-reads every job the rules kept: where it can be done from, contract or employee,
 # required languages, years of experience. Needs ANTHROPIC_API_KEY (a GitHub secret for the daily run);

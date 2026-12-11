@@ -37,6 +37,40 @@ def level_of(title: str, cfg: dict) -> str:
     return "mid"
 
 
+_SAL_NUM = re.compile(r"(\d{1,3}(?:[.,]\d{3})+|\d+(?:[.,]\d+)?)\s*(k|K)?")
+_FX = {"chf": 1.05, "£": 1.15, "gbp": 1.15, "$": 0.9, "usd": 0.9, "€": 1.0, "eur": 1.0}
+
+
+def salary_eur(text: str) -> tuple[float, float] | None:
+    """Rough yearly (min, max) in EUR from a salary string such as "€45K – €55K" or "$3.5k–$5k/month"."""
+    if not text:
+        return None
+    t = text.lower()
+    if re.search(r"\b(ca|au|nz)\$|cad|aud|inr|₹|pln|zł|sek|nok|dkk", t):
+        return None                                   # other currencies: too unsure to judge
+    rate = next((v for k, v in _FX.items() if k in t), 1.0)
+    vals = []
+    for num, k in _SAL_NUM.findall(text):
+        n = num.replace(",", "").replace(".", "") if re.fullmatch(r"\d{1,3}(?:[.,]\d{3})+", num) else num.replace(",", ".")
+        try:
+            v = float(n)
+        except ValueError:
+            continue
+        if k:
+            v *= 1000
+        vals.append(v)
+    if not vals:
+        return None
+    if re.search(r"month|mes|/mo\b|monthly", t):
+        vals = [v * 12 for v in vals]
+    elif re.search(r"hour|hora|/h\b", t):
+        vals = [v * 1700 for v in vals]
+    vals = [v for v in vals if v >= 5000]               # drop stray small numbers
+    if not vals:
+        return None
+    return min(vals) * rate, max(vals) * rate
+
+
 def years_required(desc: str) -> int | None:
     vals = [int(m.group(1)) for m in YEARS.finditer(desc or "") if 0 < int(m.group(1)) <= 15]
     return max(vals) if vals else None
@@ -86,6 +120,20 @@ def score(job: Job, cfg: dict, today: dt.date | None = None) -> None:
                 total += 2
         except ValueError:
             pass
+
+    floor = cfg.get("min_salary_eur")
+    sal = salary_eur(job.salary) if floor else None
+    if sal:
+        lo, hi = sal
+        if hi < floor:
+            total -= 40                                 # pays below your floor: sinks below min_score
+            reasons.append(f"pays below {floor // 1000}k ({job.salary})")
+        elif lo >= floor * 1.25:
+            total += 10
+            reasons.append(f"pays well ({job.salary})")
+        else:
+            total += 5
+            reasons.append(f"salary published ({job.salary})")
 
     if not job.language:
         job.language = language.detect(job.title, job.description)
