@@ -99,14 +99,17 @@ ATS = {
     "lever": ("https://api.lever.co/v0/postings/{slug}?mode=json", parse_lever),
     "ashby": ("https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true", parse_ashby),
     # Large employers post thousands of jobs worldwide; we ask only for their Finland postings.
-    "smartrecruiters": ("https://api.smartrecruiters.com/v1/companies/{slug}/postings?country=fi&limit=100", parse_smartrecruiters),
+    "smartrecruiters": ("https://api.smartrecruiters.com/v1/companies/{slug}/postings?country={country}&limit=100", parse_smartrecruiters),
 }
+
+
+SMARTRECRUITERS_COUNTRY = "fi"   # config.yaml -> home.smartrecruiters_country
 
 
 def _one(ats: str, slug: str):
     url, parse = ATS[ats]
     try:
-        data = get(url.format(slug=slug))
+        data = get(url.format(slug=slug, country=SMARTRECRUITERS_COUNTRY))
     except FetchError as e:
         return slug, None, str(e)
     if data is None:

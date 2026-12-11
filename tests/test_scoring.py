@@ -7,7 +7,7 @@ import yaml
 from radar import scoring
 from radar.models import Job
 
-CFG = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+CFG = yaml.safe_load((Path(__file__).parent / "config_reference.yaml").read_text(encoding="utf-8"))
 
 
 def job(title, description="", **kw):

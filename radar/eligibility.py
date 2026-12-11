@@ -22,6 +22,19 @@ from .models import Job
 I = re.IGNORECASE
 
 FINLAND = re.compile(r"\b(Finland|Suomi|Helsinki|Espoo|Vantaa|Tampere|Turku|Oulu|Nordics?|Nordic countries)\b", I)
+# "Home" country. The label stays "finland" internally for compatibility; config.yaml can point it elsewhere.
+HOME_COUNTRY = "finland"
+HOME_REMOTE_ONLY = False
+
+
+def configure(home: dict | None) -> None:
+    """Point the home-country label at another country (config.yaml -> home)."""
+    global FINLAND, HOME_COUNTRY, HOME_REMOTE_ONLY
+    if not home:
+        return
+    FINLAND = re.compile(r"\b(" + "|".join(home["places"]) + r")\b", I)
+    HOME_COUNTRY = home["country"].lower()
+    HOME_REMOTE_ONLY = bool(home.get("remote_only", False))
 EUROPE = re.compile(r"\b(Europe(an)?|EMEA|EEA|European Union|Eurozone)\b", I)
 EUROPE_CS = re.compile(r"\b(EU|CET|CEST|EET|EEST|GMT ?\+ ?[0-3]|UTC ?\+ ?[0-3])\b")  # case-sensitive on purpose
 WORLDWIDE = re.compile(r"\b(worldwide|world[- ]wide|anywhere|global(ly)?|international|all countries|any ?where in the world)\b", I)
@@ -116,10 +129,10 @@ def _from_restrictions(countries: list[str]) -> tuple[str, str] | None:
     names = {c.strip().lower() for c in countries if c and c.strip()}
     if not names:
         return None
-    if "finland" in names:
+    if HOME_COUNTRY in names:
         if len(names) > 3:
-            return "europe", f"Finland is one of {len(names)} allowed countries"
-        return "finland", "Finland is on the allowed-country list"
+            return "europe", f"{HOME_COUNTRY.title()} is one of {len(names)} allowed countries"
+        return "finland", f"{HOME_COUNTRY.title()} is on the allowed-country list"
     if any(EUROPE.search(c) or "emea" in c for c in names):
         return "europe", "allowed regions include Europe"
     if names <= NORTH_AMERICA:
@@ -173,7 +186,9 @@ def classify(job: Job) -> tuple[str, str]:
     if FINLAND.search(loc):
         # Finland as one entry in a long list of countries means "remote across Europe", not a Finland job.
         if is_remote(job) and len(set(m.lower() for m in EU_COUNTRY.findall(loc))) >= 3:
-            return "europe", f'Finland is one of several countries listed: "{loc[:60]}"'
+            return "europe", f'Home country is one of several countries listed: "{loc[:60]}"'
+        if HOME_REMOTE_ONLY and not is_remote(job):
+            return "not_remote", "in the home country but not remote"
         return "finland", f'location "{loc[:60]}"'
     if not is_remote(job):
         return "not_remote", "not marked remote"

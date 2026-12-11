@@ -9,7 +9,7 @@ from radar.models import Job
 from radar.sources import SourceResult, ats, boards, hackernews
 from tests import test_sources as fx
 
-CFG = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+CFG = yaml.safe_load((Path(__file__).parent / "config_reference.yaml").read_text(encoding="utf-8"))
 TODAY = dt.date(2026, 11, 12)
 
 

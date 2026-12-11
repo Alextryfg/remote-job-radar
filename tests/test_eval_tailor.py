@@ -7,7 +7,7 @@ import yaml
 from radar import evaluate, llm, tailor
 from radar.models import Job
 
-CFG = yaml.safe_load((Path(__file__).parent.parent / "config.yaml").read_text(encoding="utf-8"))
+CFG = yaml.safe_load((Path(__file__).parent / "config_reference.yaml").read_text(encoding="utf-8"))
 LONG = " Python, FastAPI and LLM tooling every day in a small product team." * 5
 
 

@@ -17,7 +17,19 @@ _SUFFIX = re.compile(r"\s+[-–—|]\s+[^-–—|]+$|\s*\([^()]+\)\s*$")
 _NORM = re.compile(r"[^a-z0-9]+")
 
 
+def apply_home(cfg: dict) -> None:
+    """Set the home country (default Finland) from config.yaml -> home."""
+    home = cfg.get("home")
+    if not home:
+        return
+    eligibility.configure(home)
+    ats.SMARTRECRUITERS_COUNTRY = home.get("smartrecruiters_country", ats.SMARTRECRUITERS_COUNTRY)
+    name = home["country"]
+    llm.SYSTEM = llm.SYSTEM.replace("Finland", name).replace("the Nordics", name)
+
+
 def collect(cfg: dict, companies: dict, only: set[str] | None = None, limit_boards: int | None = None) -> list[SourceResult]:
+    apply_home(cfg)
     src = cfg.get("sources", {})
 
     def on(name: str) -> bool:
@@ -52,6 +64,7 @@ def _key(job: Job) -> str:
 
 def process(jobs: list[Job], cfg: dict, today: dt.date) -> tuple[list[Job], dict]:
     """Filter and score. Returns (kept jobs, funnel counts)."""
+    apply_home(cfg)
     funnel = {"collected": len(jobs), "agency": 0, "not_remote": 0, "us_only": 0, "other_region": 0,
               "role_mismatch": 0, "low_score": 0, "duplicate": 0}
     keep_labels = set(cfg.get("keep_eligibility", ELIG_RANK))
