@@ -1,7 +1,7 @@
 """Daily digest in Markdown (also posted as a GitHub issue, which emails you)."""
 from __future__ import annotations
 
-ELIG_TEXT = {"europe": "Europe", "finland": "Finland", "worldwide": "Worldwide", "unclear": "Unclear (check)",
+ELIG_TEXT = {"europe": "Europe", "finland": "Spain", "worldwide": "Worldwide", "unclear": "Unclear (check)",
              "eu_country": "One European country"}
 
 

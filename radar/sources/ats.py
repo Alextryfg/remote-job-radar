@@ -51,6 +51,14 @@ def parse_lever(slug: str, data: list) -> list[Job]:
     return out
 
 
+def _ashby_remote(j: dict) -> bool | None:
+    """Ashby sets isRemote on hybrid jobs too; workplaceType says what it really is."""
+    wt = (j.get("workplaceType") or "").lower()
+    if wt in ("hybrid", "onsite", "on-site", "on_site"):
+        return None
+    return True if (wt == "remote" or j.get("isRemote")) else None
+
+
 def parse_ashby(slug: str, data: dict) -> list[Job]:
     out = []
     for j in data.get("jobs") or []:
@@ -68,7 +76,7 @@ def parse_ashby(slug: str, data: dict) -> list[Job]:
         out.append(Job(
             source="ashby", source_id=f"{slug}:{j.get('id')}", company=slug, title=(j.get("title") or "").strip(),
             url=j.get("jobUrl") or j.get("applyUrl") or "", location="; ".join(locs),
-            remote=True if j.get("isRemote") else None, posted=(j.get("publishedAt") or "")[:10],
+            remote=_ashby_remote(j), posted=(j.get("publishedAt") or "")[:10],
             description=(j.get("descriptionPlain") or strip_html(j.get("descriptionHtml")))[:20000],
             employment_type=j.get("employmentType") or "", salary=comp,
         ))

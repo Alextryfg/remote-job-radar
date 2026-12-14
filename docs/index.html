@@ -115,7 +115,7 @@ ol.jobs>li{border-bottom:1px solid var(--line)}
 <body>
 <div class="wrap">
   <header class="top">
-    <h1>Remote jobs you can take from Finland</h1>
+    <h1>Remote jobs you can take from Spain</h1>
     <p class="sub" id="sub">Loading today's list…</p>
     <div class="sieve" id="sieve" hidden>
       <div class="sieve-bar" id="sieveBar" role="img"></div>
@@ -186,12 +186,12 @@ ol.jobs>li{border-bottom:1px solid var(--line)}
     <ol>
       <li>Press <b>Open posting</b>. Applications always go through the company's own form; this tool never applies for you.</li>
       <li>Press <b>Copy tailoring prompt</b>, paste it into Claude together with your CV, and use the result to adjust your CV summary and write the short answers.</li>
-      <li>Where the form asks for location or work authorisation, say: based in Finland (EU), available as a contractor invoicing through your own registered business, or as an employee through an employer of record.</li>
+      <li>Where the form asks for location or work authorisation, say: based in Spain (EU citizen), no visa sponsorship needed, available as an employee (or through an employer of record).</li>
       <li>Set the status to “Applied” and note the date and any contact name.</li>
     </ol>
     <h2>What the labels mean</h2>
     <ul>
-      <li><b>Europe</b>, <b>Finland</b>, <b>Worldwide</b>: the posting says so in its location or description.</li>
+      <li><b>Europe</b>, <b>Spain</b>, <b>Worldwide</b>: the posting says so in its location or description.</li>
       <li><b>Check the posting</b>: it is remote but does not say from where. Many of these turn out to be US-only.</li>
       <li><b>One European country</b>: remote, but tied to a country such as the UK or Germany. Usually needs residence there; worth asking only when the fit is very strong.</li>
     </ul>
@@ -223,7 +223,7 @@ ol.jobs>li{border-bottom:1px solid var(--line)}
 </div>
 
 <script>
-const ELIG = {europe:["Europe","ok"], finland:["Finland","ok"], worldwide:["Worldwide","ok"],
+const ELIG = {europe:["Europe","ok"], finland:["Spain","ok"], worldwide:["Worldwide","ok"],
               unclear:["Check the posting","check"], eu_country:["One European country",""]};
 const LANG = {fi:"In Finnish", de:"In German", other:"Not in English"};
 const LEVEL = {junior:"Junior", mid:"Mid / not stated", senior:"Senior", staff:"Staff or lead"};
@@ -290,7 +290,7 @@ function prompt(j){
   return `I am applying for this job. Using my CV (attached), do three things:
 1. Rewrite my CV summary in 3 lines for this role, using only facts from my CV.
 2. Pick the 4 CV bullets that fit best and tighten them toward what this posting asks for.
-3. Draft a 120-word note to the hiring manager. Say I am based in Finland (EU) and can work as a contractor invoicing through my own business.
+3. Draft a 120-word note to the hiring manager. Say I am based in Spain (EU citizen) and need no visa sponsorship.
 
 Job: ${j.title}
 Company: ${j.company}
