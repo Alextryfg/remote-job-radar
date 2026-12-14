@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-13T21:50:01+00:00",
- "date": "2026-12-13",
- "new_today": 10,
+ "generated_at": "2026-12-14T02:14:58+00:00",
+ "date": "2026-12-14",
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 35065,
-  "agency": 28,
-  "not_remote": 700,
-  "us_only": 573,
-  "other_region": 671,
-  "role_mismatch": 32934,
+  "collected": 35063,
+  "agency": 25,
+  "not_remote": 699,
+  "us_only": 575,
+  "other_region": 669,
+  "role_mismatch": 32938,
   "low_score": 0,
   "duplicate": 11,
-  "matched": 148
+  "matched": 146
  },
  "llm": {
   "enabled": false
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1509,
+   "fetched": 1508,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14695,
+   "fetched": 14694,
    "matched": 99,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 5,
+   "matched": 3,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -1292,39 +1292,6 @@
    "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
   },
   {
-   "source": "himalayas",
-   "company": "Mercor",
-   "title": "C Software Developer - Fully Remote | Upto $130/task Task based",
-   "url": "https://himalayas.app/companies/mercor/jobs/c-software-developer-fully-remote-upto-130-task-task-based-9086983246?utm_source=api",
-   "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria, Bahrain, Bangladesh, Belgium, Benin, Bolivia, Bosnia and Herzegovina, Botswana, Brazil, Brunei Darussalam, Bulgaria, Canada, Chile, Colombia, Costa Rica, Croatia, Cyprus, Czechia, Côte d'Ivoire, Denmark, Dominican Republic, Ecuador, Egypt, El Salvador, Estonia, Finland, France, Gabon, Gambia, Germany, Ghana, Greece, Guatemala, Guyana, Hungary, Iceland, India, Indonesia, Ireland, Israel, Italy, Jamaica, Japan, Jordan, Kuwait, Lao People's Democratic Republic, Latvia, Lithuania, Luxembourg, Madagascar, Malaysia, Malta, Mauritius, Mexico, Monaco, Mongolia, Morocco, Mozambique, Namibia, Nepal, Netherlands, New Zealand, Nigeria, North Macedonia, Norway, Oman, Panama, Paraguay, Peru, Philippines, Poland, Portugal, Qatar, Romania, Rwanda, Saint Lucia, San Marino, Saudi Arabia, Senegal, Serbia, Singapore, Slovakia, Slovenia, South Africa, South Korea, Spain, Sri Lanka, Sweden, Switzerland, Taiwan, Tanzania, Thailand, Trinidad and Tobago, Tunisia, Turkey, United Arab Emirates, United Kingdom, United States, Uruguay, Uzbekistan, Vietnam",
-   "remote": true,
-   "posted": "2026-12-13",
-   "employment_type": "Contractor",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Au\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 76,
-   "reasons": [
-    "skills: agents",
-    "asks for 3+ years",
-    "contract or part-time possible",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-13",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/mercor/jobs/c-software-developer-fully-remote-upto-130-task-task-based-9086983246",
-   "snippet": "About the job Mercor connects elite creative and technical talent with leading AI research labs. Headquartered in San Francisco, our investors include Benchmark , General Catalyst , Peter Thiel , Adam D'Angelo , Larry Summers , and Jack Dorsey . Position: Software Engineer, C — Codebase Q&A Type: Contract Compensation: $130 per approved task Location: Remote Role Responsibilities Select tasks from a pre-validated poo"
-  },
-  {
    "source": "ashby",
    "company": "Supabase",
    "title": "Software Engineer - Turso",
@@ -1853,39 +1820,6 @@
    "snippet": "We build AgentBus: a distributed runtime for agents. We're early and small, so you'll work across the whole product. Source on GitHub: https://github.com/staysup/agentbus We're looking for: - Strong fundamentals in at least one general-purpose language. Our core is Go and the cockpit is TypeScript and React. - Good systems design: queues, leases, fencing, distributed algorithms. - Real fluency with AI coding agents, "
   },
   {
-   "source": "hackernews",
-   "company": "Akademeia Technologies",
-   "title": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week",
-   "url": "https://news.ycombinator.com/item?id=50779805",
-   "location": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week",
-   "remote": true,
-   "posted": "2026-12-06",
-   "employment_type": "",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "location \"Akademeia Technologies | Senior Full-Stack Engineer (React, \"",
-   "role": "Full-Stack Engineer",
-   "level": "senior",
-   "score": 71,
-   "reasons": [
-    "skills: typescript, postgres",
-    "senior-level title",
-    "contract or part-time possible",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-11",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "hackernews:50779805",
-   "snippet": "We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiat"
-  },
-  {
    "source": "ashby",
    "company": "Alan",
    "title": "Fullstack Software Engineer (x/f/m) -Automated Resolution",
@@ -2289,6 +2223,38 @@
    "llm_min_years": -1,
    "id": "hackernews:50716636",
    "snippet": "We run a portfolio of 500+ sites and products, built and maintained with a team of AI agents. We need someone to check that what the agents ship actually works and feels right. You'll write the prompts that drive agent-run tests, run end-to-end checks of real user journeys (sign-up, sign-in, forms, checkout), confirm real issues, throw out false alarms, and say plainly when a page looks or feels off. You should be co"
+  },
+  {
+   "source": "hackernews",
+   "company": "Akademeia Technologies",
+   "title": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week",
+   "url": "https://news.ycombinator.com/item?id=50779805",
+   "location": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week",
+   "remote": true,
+   "posted": "2026-12-06",
+   "employment_type": "",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "location \"Akademeia Technologies | Senior Full-Stack Engineer (React, \"",
+   "role": "Full-Stack Engineer",
+   "level": "senior",
+   "score": 68,
+   "reasons": [
+    "skills: typescript, postgres",
+    "senior-level title",
+    "contract or part-time possible"
+   ],
+   "first_seen": "2026-12-11",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "hackernews:50779805",
+   "snippet": "We build Akademeia Boardroom, governance software for nonprofit boards and the foundations that fund them. We have a working React/TypeScript prototype and need a senior engineer to own the production foundation: Postgres/Supabase data model, row-level security for multi-tenant isolation, auth with MFA, audit logging, CI and tests, and prep for an independent pen test. Starts January 2027. Apply at https://akademeiat"
   },
   {
    "source": "ashby",
@@ -3821,38 +3787,6 @@
    "llm_min_years": -1,
    "id": "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e",
    "snippet": "ABOUT SUPABASE\n\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\n\n\n\n\nABOUT THE ROLE\n\nSupabase runs millions of Postgres databases, and storage performance is now one of the biggest levers on how fast, reliab"
-  },
-  {
-   "source": "himalayas",
-   "company": "WeRobot - Beyond digital",
-   "title": "Microsoft Dynamics & Power Platform Engineer (w/m/d)",
-   "url": "https://himalayas.app/companies/werobot-beyond-digital/jobs/microsoft-dynamics-power-platform-engineer-w-m-d?utm_source=api",
-   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-   "remote": true,
-   "posted": "2026-12-13",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmar\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 59,
-   "reasons": [
-    "skills: azure, cloud",
-    "posted this week",
-    "posting is in German"
-   ],
-   "first_seen": "2026-12-13",
-   "language": "de",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/werobot-beyond-digital/jobs/microsoft-dynamics-power-platform-engineer-w-m-d",
-   "snippet": "Kategorie: Technologie Standort: Dynamics 365 CRM / Power Platform Engineer (w/m/d) Wir suchen ab sofort: 3x Microsoft Dynamics Power Platform Engineer Du entwickelst Anpassungen und Erweiterungen für Microsoft Dynamics 365 einschließlich der Erstellung von Plugins, Flows, benutzerdefinierten Entitäten und Business Process Flows. Du entwickelst Funktionalitäten der Standard Module (Sales, Customer Service, Field Serv"
   },
   {
    "source": "ashby",
