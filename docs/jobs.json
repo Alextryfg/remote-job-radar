@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T02:00:16+00:00",
+ "generated_at": "2026-12-15T08:01:36+00:00",
  "date": "2026-12-15",
- "new_today": 11,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 34405,
-  "agency": 37,
-  "not_remote": 1205,
-  "us_only": 362,
-  "other_region": 386,
-  "role_mismatch": 32269,
+  "collected": 34391,
+  "agency": 26,
+  "not_remote": 1210,
+  "us_only": 361,
+  "other_region": 389,
+  "role_mismatch": 32260,
   "low_score": 0,
   "duplicate": 13,
-  "matched": 133
+  "matched": 132
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14174,
+   "fetched": 14165,
    "matched": 12,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1505,
+   "fetched": 1507,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14596,
+   "fetched": 14588,
    "matched": 85,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 5,
+   "matched": 4,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -85,7 +85,7 @@
   {
    "name": "jobicy",
    "ok": true,
-   "fetched": 131,
+   "fetched": 132,
    "matched": 1,
    "detail": "regions: europe, emea, anywhere",
    "error": ""
@@ -2163,36 +2163,6 @@
    "llm_min_years": -1,
    "id": "ashby:oneleet:e178bb4b-b402-4630-aaba-89a3c2841518",
    "snippet": "ABOUT ONELEET\n\nOneleet's mission is to make effective cybersecurity painless. We're building the all-in-one security and compliance platform: real security first, compliance as the result. \n\nOur $33M Series A was led by Dawn Capital, with participation from Y Combinator, Frank Slootman (former CEO of Snowflake and ServiceNow), Arash Ferdowsi (co-founder of Dropbox), and leading founders and CISOs. We're one of the fa"
-  },
-  {
-   "source": "himalayas",
-   "company": "Profolio",
-   "title": "Full Stack Software Engineer",
-   "url": "https://himalayas.app/companies/profolio/jobs/full-stack-software-engineer?utm_source=api",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-   "remote": true,
-   "posted": "2026-12-14",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herz\"",
-   "role": "Full-Stack Engineer",
-   "level": "mid",
-   "score": 68,
-   "reasons": [
-    "posted this week"
-   ],
-   "first_seen": "2026-12-14",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/profolio/jobs/full-stack-software-engineer",
-   "snippet": "## About the role General engineer working to build software solutions for end users ## What we're seeking ### Must have {{Please add qualifications or remove this section}} ### Nice to have - Foster a collaborative, ambitious, and outcome-driven culture that embodies our values - Passionately push for results, think and act quickly, operate long-term and in the best interest of our goals - Ability to operate in a fa"
   },
   {
    "source": "ashby",
