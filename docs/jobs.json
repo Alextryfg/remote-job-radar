@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T08:01:36+00:00",
+ "generated_at": "2026-12-15T13:19:40+00:00",
  "date": "2026-12-15",
  "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 34391,
-  "agency": 26,
-  "not_remote": 1210,
-  "us_only": 361,
-  "other_region": 389,
-  "role_mismatch": 32260,
+  "collected": 34280,
+  "agency": 16,
+  "not_remote": 1201,
+  "us_only": 363,
+  "other_region": 385,
+  "role_mismatch": 32172,
   "low_score": 0,
   "duplicate": 13,
-  "matched": 132
+  "matched": 130
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14165,
+   "fetched": 14162,
    "matched": 12,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1507,
+   "fetched": 1505,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14588,
+   "fetched": 14481,
    "matched": 85,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 4,
+   "matched": 3,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -69,7 +69,7 @@
   {
    "name": "remotive",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "matched": 1,
    "detail": "",
    "error": ""
@@ -94,14 +94,14 @@
    "name": "arbeitnow",
    "ok": true,
    "fetched": 1500,
-   "matched": 1,
+   "matched": 0,
    "detail": "newest 1,500 listings (5 pages)",
    "error": ""
   },
   {
    "name": "workingnomads",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "matched": 0,
    "detail": "",
    "error": ""
@@ -109,7 +109,7 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 132,
+   "fetched": 133,
    "matched": 23,
    "detail": "Ask HN: Who is hiring? (December 2026)",
    "error": ""
@@ -2440,38 +2440,6 @@
    "snippet": "Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains.\n\nAs an Integration Engineer, you will improve the e-commerce experience for hundreds of millions of users across the world by serving as the technical advisor to e-commerce compa"
   },
   {
-   "source": "arbeitnow",
-   "company": "ecosio",
-   "title": "Test Automation Engineer (f/m/d)",
-   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-   "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-   "remote": true,
-   "posted": "2026-12-12",
-   "employment_type": "",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remo\"",
-   "role": "Forward Deployed / Solutions Engineer",
-   "level": "mid",
-   "score": 66,
-   "reasons": [
-    "skills: java, spring, docker",
-    "contract or part-time possible",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-12",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "arbeitnow:remote-test-automation-engineer-258895",
-   "snippet": "ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external"
-  },
-  {
    "source": "ashby",
    "company": "Elevenlabs",
    "title": "Full-Stack Engineer - Ads Engine",
@@ -3447,38 +3415,6 @@
    "llm_min_years": -1,
    "id": "ashby:supabase:463d8cd7-3092-44eb-b80e-8d21008e569e",
    "snippet": "ABOUT SUPABASE\n\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\n\n\n\n\nABOUT THE ROLE\n\nSupabase runs millions of Postgres databases, and storage performance is now one of the biggest levers on how fast, reliab"
-  },
-  {
-   "source": "himalayas",
-   "company": "Betterfly",
-   "title": "Software Engineer",
-   "url": "https://himalayas.app/companies/betterfly/jobs/software-engineer?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted": "2026-12-14",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "finland",
-   "eligibility_reason": "location \"Spain\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 59,
-   "reasons": [
-    "skills: typescript, ci/cd, cloud",
-    "posted this week",
-    "posting is not in English"
-   ],
-   "first_seen": "2026-12-15",
-   "language": "other",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/betterfly/jobs/software-engineer",
-   "snippet": "¡Sé un Betterfly er! 🚀 Betterfly es una Plataforma Digital única en su género, que permite a las empresas brindar beneficios a sus colaboradores de una forma flexible, a la vez que les permite impactar positivamente al mundo, transformando sus hábitos saludables en donaciones sociales. Somos un equipo IA-native: la IA no es un piloto ni un discurso, es parte de cómo construimos producto cada día. Nos mueve hacer las "
   },
   {
    "source": "ashby",
