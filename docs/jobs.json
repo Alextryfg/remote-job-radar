@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-16T04:53:30+00:00",
+ "generated_at": "2026-12-16T17:22:03+00:00",
  "date": "2026-12-16",
- "new_today": 1,
+ "new_today": 9,
  "first_run": false,
  "funnel": {
-  "collected": 34239,
-  "agency": 51,
-  "not_remote": 1202,
-  "us_only": 369,
-  "other_region": 385,
-  "role_mismatch": 32091,
+  "collected": 34039,
+  "agency": 16,
+  "not_remote": 1185,
+  "us_only": 360,
+  "other_region": 374,
+  "role_mismatch": 31958,
   "low_score": 1,
-  "duplicate": 12,
-  "matched": 128
+  "duplicate": 10,
+  "matched": 135
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14193,
+   "fetched": 14146,
    "matched": 11,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1505,
+   "fetched": 1491,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,8 +37,8 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14407,
-   "matched": 83,
+   "fetched": 14262,
+   "matched": 82,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
   },
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 3,
+   "matched": 9,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -69,7 +69,7 @@
   {
    "name": "remotive",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "matched": 1,
    "detail": "",
    "error": ""
@@ -85,8 +85,8 @@
   {
    "name": "jobicy",
    "ok": true,
-   "fetched": 132,
-   "matched": 1,
+   "fetched": 133,
+   "matched": 2,
    "detail": "regions: europe, emea, anywhere",
    "error": ""
   },
@@ -101,7 +101,7 @@
   {
    "name": "workingnomads",
    "ok": true,
-   "fetched": 40,
+   "fetched": 43,
    "matched": 0,
    "detail": "",
    "error": ""
@@ -109,8 +109,8 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 135,
-   "matched": 24,
+   "fetched": 136,
+   "matched": 25,
    "detail": "Ask HN: Who is hiring? (December 2026)",
    "error": ""
   }
@@ -138,38 +138,6 @@
   }
  ],
  "jobs": [
-  {
-   "source": "himalayas",
-   "company": "EUROPEAN DYNAMICS",
-   "title": "Junior Java Web Developer with German",
-   "url": "https://himalayas.app/companies/european-dynamics/jobs/junior-java-web-developer-with-german?utm_source=api",
-   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
-   "remote": true,
-   "posted": "2026-12-15",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmar\"",
-   "role": "Java Backend Engineer",
-   "level": "junior",
-   "score": 100,
-   "reasons": [
-    "skills: java, spring boot, spring, angular, docker, ci/cd",
-    "junior-friendly title",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-16",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/european-dynamics/jobs/junior-java-web-developer-with-german",
-   "snippet": "Are you a passionate Junior Java Web Developer looking for an exciting opportunity to grow and work on impactful projects? We are seeking a highly motivated Junior Java Developer Developer to join our dynamic team. You will have the flexibility to work fully remotely from within Greece or the EU. As part of a supportive project team, you will develop challenging applications for major public organizations across Germ"
-  },
   {
    "source": "ashby",
    "company": "Kota",
@@ -362,6 +330,39 @@
    "snippet": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Bu"
   },
   {
+   "source": "himalayas",
+   "company": "AlmavivA de Belgique",
+   "title": "Full Stack Developer - remote from EU - Deadline 21/12/26",
+   "url": "https://himalayas.app/companies/almaviva/jobs/full-stack-developer-remote-from-eu-deadline-21-12-26?utm_source=api",
+   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Contractor",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herz\"",
+   "role": "Full-Stack Engineer",
+   "level": "mid",
+   "score": 87,
+   "reasons": [
+    "skills: java, spring, angular, typescript, ci/cd, oracle",
+    "asks for 15+ years",
+    "contract or part-time possible",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/almaviva/jobs/full-stack-developer-remote-from-eu-deadline-21-12-26",
+   "snippet": "Development of front-end website architecture. Design of user interactions on web pages. Development of back-end website applications. Implement core business logic. Apply data and security best practices: input validation, authentication/authorization, secure storage, compliant logging and monitoring. Ensure web applications are optimized for performance and functionality across different browsers and devices. Desig"
+  },
+  {
    "source": "hackernews",
    "company": "APPLICATIONS CLOSED",
    "title": "APPLICATIONS CLOSED",
@@ -453,7 +454,7 @@
    "llm_languages": [],
    "llm_min_years": -1,
    "id": "ashby:blp-digital:d1de0806-bc08-44e4-9a67-8b46643e0231",
-   "snippet": "Join BLP and help make the world’s business processes autonomous! \n\nOur agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains. \n\nToday, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improveme"
+   "snippet": "Join BLP and help make the world’s business processes autonomous.\n\nBLP is the AI company that makes business processes autonomous. The BLP Agentic AI Platform runs processes such as accounts payable from document arrival to ERP posting, so the same team can handle five to ten times the volume. Most AI never makes it past the pilot. Ours runs the processes of 600+ companies in more than 42 countries every day, from mi"
   },
   {
    "source": "ashby",
@@ -643,37 +644,6 @@
    "llm_min_years": -1,
    "id": "hackernews:50893107",
    "snippet": "we build automated b2b financial data terminals and high-throughput webhook infrastructure. we operate as an ai-native engineering team - coding agents write most of our boilerplate, so we ship fast and need an attacker-minded security engineer to break our systems before anyone else does. stack: python, typescript/next.js, postgresql, cloudflare workers/r2, linux. what you'll break and harden: - source-assisted whit"
-  },
-  {
-   "source": "ashby",
-   "company": "Joko",
-   "title": "Full-Stack Engineer",
-   "url": "https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc",
-   "location": "Paris; France; Barcelona",
-   "remote": true,
-   "posted": "2026-01-30",
-   "employment_type": "FullTime",
-   "salary": "€80K – €160K • Offers Equity",
-   "eligibility": "finland",
-   "eligibility_reason": "location \"Paris; France; Barcelona\"",
-   "role": "Full-Stack Engineer",
-   "level": "mid",
-   "score": 82,
-   "reasons": [
-    "skills: typescript, python, llm, agents",
-    "pays well (€80K – €160K • Offers Equity)"
-   ],
-   "first_seen": "2026-12-15",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "ashby:joko:2f122a74-c0a5-4836-b851-d296f20626cc",
-   "snippet": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make sh"
   },
   {
    "source": "ashby",
@@ -956,36 +926,6 @@
   },
   {
    "source": "ashby",
-   "company": "Camunda",
-   "title": "Software Engineer - Engineering Operations",
-   "url": "https://jobs.ashbyhq.com/camunda/327f13d9-6054-46e5-96cd-bd757554f478",
-   "location": "Remote",
-   "remote": true,
-   "posted": "2026-10-05",
-   "employment_type": "FullTime",
-   "salary": "",
-   "eligibility": "worldwide",
-   "eligibility_reason": "description says \"Work from anywhere\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 79,
-   "reasons": [
-    "skills: java, docker, python, agents, ci/cd, agentic"
-   ],
-   "first_seen": "2026-12-11",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "ashby:camunda:327f13d9-6054-46e5-96cd-bd757554f478",
-   "snippet": "Camunda is the enterprise platform for agentic orchestration, enabling organizations to coordinate AI agents, people, and systems across complex, end-to-end business processes. With built-in governance, auditability, and human oversight, Camunda gives enterprises the control they need to move AI from pilots to production — safely and at scale. Trusted by over 700 organizations worldwide, including 9 of top 10 US bank"
-  },
-  {
-   "source": "ashby",
    "company": "Elevenlabs",
    "title": "Safety Engineer (Backend Leaning)",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
@@ -1015,6 +955,37 @@
    "llm_min_years": -1,
    "id": "ashby:elevenlabs:a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
    "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
+  },
+  {
+   "source": "ashby",
+   "company": "Joko",
+   "title": "Full-Stack Engineer",
+   "url": "https://jobs.ashbyhq.com/joko/2f122a74-c0a5-4836-b851-d296f20626cc",
+   "location": "Paris; France; Barcelona",
+   "remote": true,
+   "posted": "2026-01-30",
+   "employment_type": "FullTime",
+   "salary": "€80K – €160K • Offers Equity",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Paris; France; Barcelona\"",
+   "role": "Full-Stack Engineer",
+   "level": "mid",
+   "score": 79,
+   "reasons": [
+    "skills: typescript, llm, agents",
+    "pays well (€80K – €160K • Offers Equity)"
+   ],
+   "first_seen": "2026-12-15",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "ashby:joko:2f122a74-c0a5-4836-b851-d296f20626cc",
+   "snippet": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make sh"
   },
   {
    "source": "ashby",
@@ -1357,6 +1328,37 @@
    "snippet": "HEALTH CAN’T WAIT. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something"
   },
   {
+   "source": "himalayas",
+   "company": "Fistrek",
+   "title": "Desarrollador/a Backend – Java",
+   "url": "https://himalayas.app/companies/fistrek/jobs/desarrollador-a-backend-java?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Spain\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 74,
+   "reasons": [
+    "skills: java, spring boot, spring",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/fistrek/jobs/desarrollador-a-backend-java",
+   "snippet": "Responsabilidades: Desarrollar soluciones backend utilizando Java. Implementar servicios con Spring Boot. Participar en el diseño y desarrollo de aplicaciones para el sector bancario. Colaborar con los equipos de proyecto en la resolución de incidencias. Garantizar la calidad y el rendimiento del código desarrollado. Requisitos: Experiencia de 3 a 5 años como desarrollador/a backend. Conocimientos sólidos de Java. Ex"
+  },
+  {
    "source": "hackernews",
    "company": "Mastra YC'25",
    "title": "Mastra YC'25| AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time Mastra is the open-source TypeScript framework for building AI agents (agents, workflow",
@@ -1513,6 +1515,37 @@
    "llm_min_years": -1,
    "id": "ashby:scarlet:e62ddb46-0fa6-4050-baa5-fa1860ef898c",
    "snippet": "WE PULL MEDICAL TECHNOLOGY FROM THE FUTURE TO SOLVE HUMAN HEALTH.\n\n \n\nScarlet is authorised to assess and certify medical devices. We combine clinical, technical and regulatory expertise with AI agents and software so rigorous certification can keep pace with product development at the world’s most ambitious technology companies, without lowering the safety bar.\n\nOur customers have cut a year or more from their certi"
+  },
+  {
+   "source": "himalayas",
+   "company": "Teampilot",
+   "title": "Backend Developer (Progress OpenEdge / ABL)",
+   "url": "https://himalayas.app/companies/teampilot/jobs/backend-developer-progress-openedge-abl?utm_source=api",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Netherlands, Norway, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Contractor",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmar\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 73,
+   "reasons": [
+    "contract or part-time possible",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/teampilot/jobs/backend-developer-progress-openedge-abl",
+   "snippet": "TeamPilot is looking for a Backend Developer with experience in Progress OpenEdge and ABL. This is a remote consulting opportunity starting in January or February, working with a well-established Nordic software company in the healthcare sector. The assignment focuses on maintaining, developing, and ensuring the stability of a business-critical backend system handling sensitive data. You will become part of an experi"
   },
   {
    "source": "ashby",
@@ -1760,6 +1793,39 @@
    "snippet": "The best developers don't wait for a customer to tell them something's broken. They catch it first, in the pull request, in staging, or in the checkout flow at 3am, before a single user notices. That instinct is Checkly's whole reason to exist. We give developers and their agents the tools to own reliability the way they own their code: monitoring defined as code, powered by OpenTelemetry and Playwright, versioned an"
   },
   {
+   "source": "himalayas",
+   "company": "knowmad mood",
+   "title": "Java Software Engineer | Inglés | 100% Remoto",
+   "url": "https://himalayas.app/companies/buzzmn/jobs/java-software-engineer-ingles-100-remoto-623406983?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full Time",
+   "salary": "EUR 40,000-49,000",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Spain\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 71,
+   "reasons": [
+    "skills: java, spring boot, spring, docker, ci/cd",
+    "posted this week",
+    "salary published (EUR 40,000-49,000)",
+    "posting is not in English"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "other",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/buzzmn/jobs/java-software-engineer-ingles-100-remoto-623406983",
+   "snippet": "We are knowmad mood ! Somos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de aportar valor a los clientes e impulsar nuestro talento. Formado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capaces de generar conexi"
+  },
+  {
    "source": "ashby",
    "company": "Supabase",
    "title": "Software Engineer - AI Tooling Infrastructure",
@@ -1822,6 +1888,38 @@
    "llm_min_years": -1,
    "id": "ashby:everai:6f9797f8-0768-4cf5-8112-7c8fe213f652",
    "snippet": "OUR VISION & PRODUCTS\n\n🚀 EverAI — Building the Future of AI Companionship\n\nOne of the Top Largest & Fastest-Growing AI Companies in the World\n\n60 Million Users in 3 years — Help Us Reach 100M first, 500M next\n\n\n\nAt EverAI, we’re shaping what it means to connect with AI. With 60 million users and counting, we're not just building products — we're creating entirely new categories.\n\nOur flagship product is the world’s l"
+  },
+  {
+   "source": "jobicy",
+   "company": "Supabase",
+   "title": "Platform Engineer, Managed Postgres",
+   "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
+   "location": "Anywhere",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full-Time",
+   "salary": "",
+   "eligibility": "worldwide",
+   "eligibility_reason": "location \"Anywhere\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 70,
+   "reasons": [
+    "skills: typescript, postgres, ci/cd, cloud",
+    "asks for 5+ years",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "jobicy:155389",
+   "snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We are seeking a Platform Software Engineer with deep experience in distributed systems to help design, build, and maintain core"
   },
   {
    "source": "ashby",
@@ -3319,7 +3417,7 @@
    "llm_languages": [],
    "llm_min_years": -1,
    "id": "ashby:blp-digital:95e7e3a9-8f14-428b-9d66-afa5d36c8d43",
-   "snippet": "Join BLP and help make the world’s business processes autonomous! \n\nOur agentic platform helps finance and operations teams worldwide remove manual work from their core business processes, so work runs end-to-end with greater control and significant productivity gains. \n\nToday, over 550 enterprise customers use BLP across 1,300+ deployed projects. In the processes we automate, customers achieve productivity improveme"
+   "snippet": "Join BLP and help make the world’s business processes autonomous.\n\nBLP is the AI company that makes business processes autonomous. The BLP Agentic AI Platform runs processes such as accounts payable from document arrival to ERP posting, so the same team can handle five to ten times the volume. Most AI never makes it past the pilot. Ours runs the processes of 600+ companies in more than 42 countries every day, from mi"
   },
   {
    "source": "ashby",
@@ -3602,6 +3700,37 @@
    "snippet": "Virtusan is a device-agnostic health coaching platform for sleep, stress and recovery. Users connect any wearable, and our coach app builds personal programs from a library of science-based protocols. You will be our first and only AI specialist, reporting to the COO. You will own: - Models that turn biometrics from many wearables into states like recovery and stress load (personal baselines, device switches, missing"
   },
   {
+   "source": "himalayas",
+   "company": "Zoi",
+   "title": "Forward Deployed Engineer Google Workspace & Gemini (m/f/d)",
+   "url": "https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-google-workspace-gemini-m-f-d?utm_source=api",
+   "location": "Portugal, Spain",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Portugal, Spain\"",
+   "role": "Forward Deployed / Solutions Engineer",
+   "level": "mid",
+   "score": 58,
+   "reasons": [
+    "skills: rag, agentic, cloud",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-google-workspace-gemini-m-f-d",
+   "snippet": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi ! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into a true competitive advantage. We are international, truly diverse, and operate with super flat hierarchies. We are expanding our European teams"
+  },
+  {
    "source": "greenhouse",
    "company": "Affirm",
    "title": "Software Engineer II, Backend",
@@ -3631,6 +3760,37 @@
    "llm_min_years": -1,
    "id": "greenhouse:affirm:8197317003",
    "snippet": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Engineering team The Engineering team builds systems that power Affirm’s mission. We take pride in our craft, building reliable, performant, and scalable solutions that touch every part of the business. Whether we’re enabling new w"
+  },
+  {
+   "source": "himalayas",
+   "company": "ecosio",
+   "title": "Solutions Engineer - EDI/e-invoicing (f/m/d)",
+   "url": "https://himalayas.app/companies/ecosio/jobs/solutions-engineer-edi-e-invoicing-f-m-d?utm_source=api",
+   "location": "Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, United Kingdom",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Croatia, France, Germany, Hungary, Italy, Portugal,\"",
+   "role": "Forward Deployed / Solutions Engineer",
+   "level": "mid",
+   "score": 57,
+   "reasons": [
+    "contract or part-time possible",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/ecosio/jobs/solutions-engineer-edi-e-invoicing-f-m-d",
+   "snippet": "Company Description ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relations"
   },
   {
    "source": "ashby",
@@ -3786,6 +3946,38 @@
    "llm_min_years": -1,
    "id": "ashby:n8n:c9fc97fa-a473-4133-b3cb-502785649ecd",
    "snippet": "The AI orchestration of your wildest imagination.\n\nn8n is the open workflow orchestration platform built for the new era of AI. We give technical teams the freedom of code with the speed of no-code, so they can automate faster, smarter, and without limits. Backed by a fiercely inventive community and 500+ builder-approved integrations, we’re changing the way people bring systems together and scale ideas for impact.\n\n"
+  },
+  {
+   "source": "himalayas",
+   "company": "Zoi",
+   "title": "Forward Deployed Engineer Data  (m/f/d)",
+   "url": "https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-data-m-f-d?utm_source=api",
+   "location": "Germany, Portugal, Spain",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Germany, Portugal, Spain\"",
+   "role": "Forward Deployed / Solutions Engineer",
+   "level": "mid",
+   "score": 55,
+   "reasons": [
+    "skills: cloud",
+    "asks for 3+ years",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/zoi/jobs/forward-deployed-engineer-data-m-f-d",
+   "snippet": "YOUR BRILLIANT FUTURE IN TECH IS NOW Welcome to the world of Zoi ! We transform manufacturing and retail enterprises through AI-first strategies that deliver measurable business value. We don't just advise: we implement, operate, and scale solutions that turn AI adoption into competitive advantage, We are expanding our European teams in Stuttgart, Cologne , Berlin, Lisbon and Spain. WHAT YOU DO GCP Analytics Mastery:"
   },
   {
    "source": "hackernews",
@@ -4001,6 +4193,39 @@
    "llm_min_years": -1,
    "id": "hackernews:50837783",
    "snippet": "Lucia Protocol is building the growth control plane: infrastructure that turns distribution into something companies can model, predict, and act on with certainty. Distribution is one of the last durable moats left; models are commoditizing, but knowing how attention and demand actually move through a system still compounds. We work at the intersection of causal inference, state space models, and world models to make"
+  },
+  {
+   "source": "hackernews",
+   "company": "Ojin",
+   "title": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time",
+   "url": "https://news.ycombinator.com/item?id=50919474",
+   "location": "Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (CET ±2h) | Full-time",
+   "remote": true,
+   "posted": "2026-12-16",
+   "employment_type": "",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "location \"Ojin | Staff Platform Engineer | HYBRID (Berlin) or REMOTE (\"",
+   "role": "Java Backend Engineer",
+   "level": "staff",
+   "score": 48,
+   "reasons": [
+    "skills: typescript, agents",
+    "staff-level title",
+    "asks for 10+ years",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-16",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "hackernews:50919474",
+   "snippet": "Hi HN! I'm Seema, Tech Recruiter at Ojin. We build real-time AI agents with a face and a voice, running on a globally distributed GPU fabric and we're now opening our technology up as a developer platform. We need a Staff Platform Engineer to run our GPU fleet across clouds, build the backend services next to it, and make the architecture calls as we scale. It's a senior individual contributor role, working directly "
   },
   {
    "source": "hackernews",
