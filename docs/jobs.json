@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T17:22:03+00:00",
+ "generated_at": "2026-12-16T20:05:35+00:00",
  "date": "2026-12-16",
- "new_today": 9,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 34039,
-  "agency": 16,
-  "not_remote": 1185,
-  "us_only": 360,
+  "collected": 34027,
+  "agency": 15,
+  "not_remote": 1180,
+  "us_only": 358,
   "other_region": 374,
-  "role_mismatch": 31958,
-  "low_score": 1,
+  "role_mismatch": 31953,
+  "low_score": 2,
   "duplicate": 10,
   "matched": 135
  },
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14146,
+   "fetched": 14150,
    "matched": 11,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1491,
+   "fetched": 1485,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14262,
+   "fetched": 14253,
    "matched": 82,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -101,7 +101,7 @@
   {
    "name": "workingnomads",
    "ok": true,
-   "fetched": 43,
+   "fetched": 42,
    "matched": 0,
    "detail": "",
    "error": ""
