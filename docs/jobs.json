@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-17T13:18:52+00:00",
+ "generated_at": "2026-12-17T16:58:54+00:00",
  "date": "2026-12-17",
- "new_today": 6,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 33994,
-  "agency": 84,
-  "not_remote": 1173,
-  "us_only": 364,
-  "other_region": 376,
-  "role_mismatch": 31855,
+  "collected": 33968,
+  "agency": 85,
+  "not_remote": 1180,
+  "us_only": 367,
+  "other_region": 371,
+  "role_mismatch": 31824,
   "low_score": 0,
   "duplicate": 10,
-  "matched": 132
+  "matched": 131
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14205,
+   "fetched": 14187,
    "matched": 11,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1487,
+   "fetched": 1488,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14158,
+   "fetched": 14149,
    "matched": 82,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 6,
+   "matched": 5,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -1042,37 +1042,6 @@
    "llm_min_years": -1,
    "id": "ashby:rerun:36652f33-61d1-48f6-861c-21c274abc0d2",
    "snippet": "At Rerun, we're building a new multimodal data stack for Physical l AI. Large parts of the physical-world economy will be transformed by these technologies, and we're building the data infrastructure and tools that enable it to happen.\n\nRerun's open source project is already loved by some of the best teams in the world. Our commercial product, Rerun DB, is a catalog and storage engine that already handles petabytes o"
-  },
-  {
-   "source": "himalayas",
-   "company": "Talent First",
-   "title": "Product Engineer, New Apps & Agents",
-   "url": "https://himalayas.app/companies/talent-first/jobs/product-engineer-new-apps-agents?utm_source=api",
-   "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Guernsey, Holy See (Vatican City State), Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Kosovo, Latvia, Liechtenstein, Lithuania, Luxembourg, Malta, Moldova, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, San Marino, Serbia, Slovakia, Slovenia, Spain, Svalbard and Jan Mayen, Sweden, Switzerland, Ukraine, United Kingdom, Åland Islands",
-   "remote": true,
-   "posted": "2026-12-16",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herz\"",
-   "role": "Full-Stack Engineer",
-   "level": "mid",
-   "score": 77,
-   "reasons": [
-    "skills: agents, agentic, claude",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-17",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/talent-first/jobs/product-engineer-new-apps-agents",
-   "snippet": "Product Engineer, New Apps & Agents Sociaaal · Fully remote (Europe or a compatible time zone) · Full-time Talent First is running this search on behalf of Sociaaal. About Sociaaal Sociaaal is the AI operator for consumer software: it buys apps, builds AI agents and grows them. Its portfolio spans 20 apps and agents, 7 of them scaling, with USD 16M in annualised revenue, 91% growth in 2025 and positive EBITDA on just"
   },
   {
    "source": "greenhouse",
