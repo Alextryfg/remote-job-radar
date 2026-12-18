@@ -1,36 +1,39 @@
-# Job radar, 2026-12-17
+# Job radar, 2026-12-18
 
-**5 new** matching jobs today (131 open in total). Top 5 new ones below.
+**8 new** matching jobs today (132 open in total). Top 8 new ones below.
 
 Full list and application tracker: https://Alextryfg.github.io/remote-job-radar/
 
 | Score | Role | Job | Company | Open to | Why |
 |---|---|---|---|---|---|
-| 74 | Java Backend Engineer | [Software Engineer](https://himalayas.app/companies/gtt/jobs/software-engineer?utm_source=api) | GTT | Europe | skills: agents, agentic; posted this week |
-| 68 | Java Backend Engineer | [Java Software Engineer + Inglés (100% teletrabajo)](https://himalayas.app/companies/buzzmn/jobs/java-software-engineer-ingles-100-teletrabajo-5652075195?utm_source=api) | knowmad mood | Spain | skills: java, spring boot, spring, ci/cd; posted this week |
-| 66 | AI / LLM Engineer | [AI Engineer Junior – IA Generativa y Desarrollo de Agentes](https://himalayas.app/companies/tecdata-engineering/jobs/ai-engineer-junior-ia-generativa-y-desarrollo-de-agentes?utm_source=api) | TECDATA ENGINEERING | Spain | skills: python, rag, llm, embeddings; junior-friendly title |
-| 60 | Full-Stack Engineer | [Java Full Stack Developer (m/f/d) – Scientific Applications](https://himalayas.app/companies/bruker/jobs/java-full-stack-developer-m-f-d-scientific-applications?utm_source=api) | Bruker | Spain | skills: java; asks for 5+ years |
-| 41 | Forward Deployed / Solutions Engineer | [Solutions Engineer](https://himalayas.app/companies/360learning/jobs/solutions-engineer-7710939638?utm_source=api) | 360Learning | Spain | asks for 5+ years; posted this week |
+| 84 | Full-Stack Engineer | [AI Product Engineer](https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443) | Finary | Europe | skills: typescript, llm, agents, agentic, cloud; asks for 3+ years |
+| 71 | Java Backend Engineer | [Ubuntu Software Engineer](https://himalayas.app/companies/canonical/jobs/ubuntu-software-engineer?utm_source=api) | Canonical | Worldwide | skills: python, cloud; asks for 4+ years |
+| 71 | Java Backend Engineer | [Software Engineer II - Experimentation](https://himalayas.app/companies/electronic-arts/jobs/software-engineer-ii-experimentation?utm_source=api) | Electronic Arts | Spain | skills: java, python; asks for 3+ years |
+| 68 | Java Backend Engineer | [Software Engineer](https://himalayas.app/companies/360learning/jobs/software-engineer?utm_source=api) | 360Learning | Spain | skills: typescript; posted this week |
+| 68 | Java Backend Engineer | [Desarrollador/a Backend Python & Agentes IA](https://himalayas.app/companies/irium/jobs/desarrollador-a-backend-python-agentes-ia?utm_source=api) | IRIUM | Spain | skills: typescript, python, openapi, cloud; posted this week |
+| 60 | Forward Deployed / Solutions Engineer | [GTM Automation Engineer (Growth Engineer)](https://himalayas.app/companies/hendrenai/jobs/gtm-automation-engineer-growth-engineer?utm_source=api) | HendrenAI | Europe | skills: python; contract or part-time possible |
+| 47 | Full-Stack Engineer | [UPDATE (Dec 18): Applications for the Lead Full Stack Engineer role will close a](https://news.ycombinator.com/item?id=50858355) | UPDATE (Dec 18): Applications  | Worldwide | staff-level title; posted this week |
+| 44 | Forward Deployed / Solutions Engineer | [Solutions Engineer](https://job-boards.eu.greenhouse.io/amplemarket/jobs/4645796101) | Amplemarket | Europe | asks for 5+ years; contract or part-time possible |
 
 ## Today's funnel
 
-- 33,968 postings collected
-- 31,824 not one of your roles
-- 367 US-only, 371 other regions, 1,180 not remote
-- 85 from agencies, 10 duplicates, 0 below the score cut-off
-- **131 matches**
+- 33,895 postings collected
+- 31,819 not one of your roles
+- 369 US-only, 361 other regions, 1,167 not remote
+- 32 from agencies, 13 duplicates, 2 below the score cut-off
+- **132 matches**
 
 ## Sources
 
-- greenhouse: ok, 14,187 fetched, 11 matched (159 of 159 boards answered, 8 no longer exist)
-- lever: ok, 1,488 fetched, 0 matched (15 of 15 boards answered)
-- ashby: ok, 14,149 fetched, 82 matched (423 of 423 boards answered, 10 no longer exist)
+- greenhouse: ok, 14,159 fetched, 12 matched (159 of 159 boards answered, 8 no longer exist)
+- lever: ok, 1,473 fetched, 0 matched (15 of 15 boards answered)
+- ashby: ok, 14,134 fetched, 81 matched (423 of 423 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 116 fetched, 0 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 5 matched (newest 2,000 listings (100 pages))
+- himalayas: ok, 2,000 fetched, 6 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 100 fetched, 1 matched
-- remotive: ok, 12 fetched, 1 matched
+- remotive: ok, 13 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 4 matched
-- jobicy: ok, 137 fetched, 2 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,500 fetched, 0 matched (newest 1,500 listings (5 pages))
+- jobicy: ok, 122 fetched, 1 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,500 fetched, 2 matched (newest 1,500 listings (5 pages))
 - workingnomads: ok, 43 fetched, 0 matched
-- hackernews: ok, 136 fetched, 25 matched (Ask HN: Who is hiring? (December 2026))
+- hackernews: ok, 135 fetched, 24 matched (Ask HN: Who is hiring? (December 2026))
