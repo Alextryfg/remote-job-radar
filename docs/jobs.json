@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T12:55:42+00:00",
+ "generated_at": "2026-12-18T16:31:33+00:00",
  "date": "2026-12-18",
- "new_today": 8,
+ "new_today": 3,
  "first_run": false,
  "funnel": {
-  "collected": 33895,
-  "agency": 32,
-  "not_remote": 1167,
-  "us_only": 369,
-  "other_region": 361,
-  "role_mismatch": 31819,
-  "low_score": 2,
-  "duplicate": 13,
-  "matched": 132
+  "collected": 33820,
+  "agency": 31,
+  "not_remote": 1164,
+  "us_only": 360,
+  "other_region": 368,
+  "role_mismatch": 31746,
+  "low_score": 4,
+  "duplicate": 14,
+  "matched": 133
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14159,
+   "fetched": 14089,
    "matched": 12,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1473,
+   "fetched": 1471,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,8 +37,8 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14134,
-   "matched": 81,
+   "fetched": 14131,
+   "matched": 82,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
   },
@@ -138,6 +138,38 @@
   }
  ],
  "jobs": [
+  {
+   "source": "himalayas",
+   "company": "AlmavivA de Belgique",
+   "title": "Back End Developer - remote from EU - Deadline 25/12/26",
+   "url": "https://himalayas.app/companies/almaviva/jobs/back-end-developer-remote-from-eu-deadline-25-12-26?utm_source=api",
+   "location": "Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain, Sweden",
+   "remote": true,
+   "posted": "2026-12-18",
+   "employment_type": "Contractor",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmar\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 98,
+   "reasons": [
+    "skills: java, spring boot, spring, docker, ci/cd, oracle",
+    "contract or part-time possible",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-18",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/almaviva/jobs/back-end-developer-remote-from-eu-deadline-25-12-26",
+   "snippet": "Development and maintenance of back-end services and core business logic in one or more back-end languages. Design and development of APIs and web services integrating server-side logic with user-facing components and external systems. Design and implementation of data storage solutions, including complex SQL queries and stored procedures. Application of security best practices: input validation, authentication and a"
+  },
   {
    "source": "ashby",
    "company": "Kota",
@@ -985,37 +1017,6 @@
   },
   {
    "source": "ashby",
-   "company": "Reedsy",
-   "title": "AI Engineer - Remote Europe",
-   "url": "https://jobs.ashbyhq.com/reedsy/b043b550-02b7-416f-8969-5db8fd9dc8ee",
-   "location": "United Kingdom; Poland; Remote; Spain; Netherlands; Portugal; France",
-   "remote": true,
-   "posted": "2025-11-12",
-   "employment_type": "FullTime",
-   "salary": "€70K – €120K • 0% – 0.2%",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"United Kingdom; Poland; Remote; Spain; Netherlands; Portugal\"",
-   "role": "AI / LLM Engineer",
-   "level": "mid",
-   "score": 78,
-   "reasons": [
-    "skills: embeddings, ci/cd, cloud",
-    "pays well (€70K – €120K • 0% – 0.2%)"
-   ],
-   "first_seen": "2026-12-11",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "ashby:reedsy:b043b550-02b7-416f-8969-5db8fd9dc8ee",
-   "snippet": "ABOUT REEDSY\n\nWe’re here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals — the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and GRRM’s cover designer.\n\nWe’ve grown to a community of 5,000,000 authors, and transformed the way people write and publish their book. Want to hop on board and help us get to our n"
-  },
-  {
-   "source": "ashby",
    "company": "Rerun",
    "title": "Software Engineer, Infrastructure",
    "url": "https://jobs.ashbyhq.com/rerun/36652f33-61d1-48f6-861c-21c274abc0d2",
@@ -1043,6 +1044,68 @@
    "llm_min_years": -1,
    "id": "ashby:rerun:36652f33-61d1-48f6-861c-21c274abc0d2",
    "snippet": "At Rerun, we're building a new multimodal data stack for Physical l AI. Large parts of the physical-world economy will be transformed by these technologies, and we're building the data infrastructure and tools that enable it to happen.\n\nRerun's open source project is already loved by some of the best teams in the world. Our commercial product, Rerun DB, is a catalog and storage engine that already handles petabytes o"
+  },
+  {
+   "source": "ashby",
+   "company": "Elevenlabs",
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+   "location": "Remote; Ireland; Europe; United States; United Kingdom",
+   "remote": true,
+   "posted": "2026-12-18",
+   "employment_type": "FullTime",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "location \"Remote; Ireland; Europe; United States; United Kingdom\"",
+   "role": "Full-Stack Engineer",
+   "level": "mid",
+   "score": 77,
+   "reasons": [
+    "skills: python, agents, cloud",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-18",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "ashby:elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90",
+   "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
+  },
+  {
+   "source": "ashby",
+   "company": "Elevenlabs",
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+   "location": "Remote; Ireland; Europe; United States; United Kingdom",
+   "remote": true,
+   "posted": "2026-12-18",
+   "employment_type": "FullTime",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "location \"Remote; Ireland; Europe; United States; United Kingdom\"",
+   "role": "Full-Stack Engineer",
+   "level": "mid",
+   "score": 77,
+   "reasons": [
+    "skills: python, agents, cloud",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-18",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "ashby:elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+   "snippet": "ABOUT ELEVENLABS\n\nElevenLabs is an AI research and product company transforming how we interact with technology.\n\nWe launched in January 2023 with the first human-like AI voice model. Today, we serve millions of users and thousands of businesses - from fast-growing startups to large enterprises like Deutsche Telekom and Meta. Our investors are some of the world's most prominent, including Andreessen Horowitz, ICONIQ "
   },
   {
    "source": "greenhouse",
@@ -1916,37 +1979,6 @@
    "snippet": "We run a portfolio of 500+ sites and products, built and maintained with a team of AI agents. We need someone to check that what the agents ship actually works and feels right. You'll write the prompts that drive agent-run tests, run end-to-end checks of real user journeys (sign-up, sign-in, forms, checkout), confirm real issues, throw out false alarms, and say plainly when a page looks or feels off. You should be co"
   },
   {
-   "source": "himalayas",
-   "company": "360Learning",
-   "title": "Software Engineer",
-   "url": "https://himalayas.app/companies/360learning/jobs/software-engineer?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted": "2026-12-17",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "finland",
-   "eligibility_reason": "location \"Spain\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 68,
-   "reasons": [
-    "skills: typescript",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-18",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/360learning/jobs/software-engineer",
-   "snippet": "At the start of 360Learning 's growth, we were only 10 developers in the R&D department working on a single codebase. Today, we are a team of 60+ engineers divided into 10 product squads. Each squad includes developers, product managers and designers. Our technical teams are paramount to 360Learning ’s response to our increasingly demanding customers and are strategic players for the growth of the company. We have th"
-  },
-  {
    "source": "hackernews",
    "company": "Akademeia Technologies",
    "title": "Akademeia Technologies | Senior Full-Stack Engineer (React, TypeScript, Supabase) | Remote (Americas or Europe) | Part-time contract, 10-15 hrs/week",
@@ -2444,14 +2476,14 @@
    "source": "arbeitnow",
    "company": "ecosio",
    "title": "Test Automation Engineer (f/m/d)",
-   "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
-   "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+   "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
    "remote": true,
    "posted": "2026-12-18",
    "employment_type": "",
    "salary": "",
    "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remo\"",
+   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia -\"",
    "role": "Forward Deployed / Solutions Engineer",
    "level": "mid",
    "score": 66,
@@ -2469,7 +2501,7 @@
    "llm_employment": "",
    "llm_languages": [],
    "llm_min_years": -1,
-   "id": "arbeitnow:remote-test-automation-engineer-493665",
+   "id": "arbeitnow:remote-test-automation-engineer-167504",
    "snippet": "ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external"
   },
   {
@@ -2802,7 +2834,7 @@
    "llm_languages": [],
    "llm_min_years": -1,
    "id": "ashby:resend:6589bee8-3ec9-4620-90b6-890b23464c4d",
-   "snippet": "Resend is growing fast, and there are now over 4 million developers using it. We’re building our core team of software engineers to support millions of emails sent every day.\n\nWe’re a small team that cares deeply about developer experience, reliability, and quality. We’re looking for engineers who enjoy shipping features end-to-end and understand how to build and operate the infrastructure behind them.\n\nThis role is "
+   "snippet": "Resend is growing fast, and there are now 6 million developers using it. We’re building our core team of software engineers to support millions of emails sent every day.\n\nWe’re a small team that cares deeply about developer experience, reliability, and quality. We’re looking for engineers who enjoy shipping features end-to-end and understand how to build and operate the infrastructure behind them.\n\nThis role is fully"
   },
   {
    "source": "ashby",
@@ -2833,7 +2865,7 @@
    "llm_languages": [],
    "llm_min_years": -1,
    "id": "ashby:resend:76dcf582-cf8b-49dd-899b-d453d6af430e",
-   "snippet": "Resend is growing fast, and there are now over 4 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products.\n\nThe Platform Squad builds and maintains the infrastructure, tools, and systems that keep Resend running reliably, securely, and at scale, empowering our teams to "
+   "snippet": "Resend is growing fast, and there are now 6 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products.\n\nThe Platform Squad builds and maintains the infrastructure, tools, and systems that keep Resend running reliably, securely, and at scale, empowering our teams to build"
   },
   {
    "source": "ashby",
@@ -2864,7 +2896,7 @@
    "llm_languages": [],
    "llm_min_years": -1,
    "id": "ashby:resend:73a37f4c-02d9-40e4-a116-70507ed413b9",
-   "snippet": "Resend is growing fast, and there are now over 4 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products.\n\nIn this role you'll build the anti-abuse systems that keep Resend open for good senders and closed to bad actors: real-time enforcement on every email, detection "
+   "snippet": "Resend is growing fast, and there are now 6 million developers using it. We’re building tools that make email better for developers. We care about dependable infrastructure, thoughtful design, and the experience of everyone building with our products.\n\nIn this role you'll build the anti-abuse systems that keep Resend open for good senders and closed to bad actors: real-time enforcement on every email, detection pipel"
   },
   {
    "source": "ashby",
