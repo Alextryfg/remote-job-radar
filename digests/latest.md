@@ -1,6 +1,6 @@
 # Job radar, 2026-12-19
 
-**9 new** matching jobs today (137 open in total). Top 9 new ones below.
+**9 new** matching jobs today (138 open in total). Top 9 new ones below.
 
 Full list and application tracker: https://Alextryfg.github.io/remote-job-radar/
 
@@ -18,19 +18,19 @@ Full list and application tracker: https://Alextryfg.github.io/remote-job-radar/
 
 ## Today's funnel
 
-- 33,805 postings collected
-- 31,693 not one of your roles
-- 370 US-only, 401 other regions, 1,161 not remote
-- 27 from agencies, 15 duplicates, 1 below the score cut-off
-- **137 matches**
+- 33,804 postings collected
+- 31,691 not one of your roles
+- 375 US-only, 396 other regions, 1,162 not remote
+- 26 from agencies, 15 duplicates, 1 below the score cut-off
+- **138 matches**
 
 ## Sources
 
-- greenhouse: ok, 14,085 fetched, 12 matched (159 of 159 boards answered, 8 no longer exist)
-- lever: ok, 1,477 fetched, 0 matched (15 of 15 boards answered)
-- ashby: ok, 14,121 fetched, 82 matched (423 of 423 boards answered, 10 no longer exist)
+- greenhouse: ok, 14,088 fetched, 12 matched (159 of 159 boards answered, 8 no longer exist)
+- lever: ok, 1,475 fetched, 0 matched (15 of 15 boards answered)
+- ashby: ok, 14,119 fetched, 82 matched (423 of 423 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 116 fetched, 0 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 10 matched (newest 2,000 listings (100 pages))
+- himalayas: ok, 2,000 fetched, 11 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 99 fetched, 0 matched
 - remotive: ok, 13 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 4 matched
