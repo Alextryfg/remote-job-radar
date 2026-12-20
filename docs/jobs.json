@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T12:29:36+00:00",
+ "generated_at": "2026-12-20T15:53:26+00:00",
  "date": "2026-12-20",
- "new_today": 3,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
   "collected": 33778,
-  "agency": 35,
+  "agency": 34,
   "not_remote": 1165,
-  "us_only": 368,
-  "other_region": 384,
-  "role_mismatch": 31681,
+  "us_only": 369,
+  "other_region": 381,
+  "role_mismatch": 31685,
   "low_score": 0,
   "duplicate": 16,
-  "matched": 129
+  "matched": 128
  },
  "llm": {
   "enabled": false
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 3,
+   "matched": 2,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -169,38 +169,6 @@
    "llm_min_years": -1,
    "id": "ashby:kota:e715e45b-f44a-4ea0-b4f7-f8e1ea4fa75c",
    "snippet": "WE'RE PROUD TO BE RANKED AS THE 12TH FASTEST GROWING STARTUP ON THE SIFTED 250 LIST! 🚀\n\n\n👉Read about it here https://www.kota.io/blog/sifted-250-2026\n\n\n\nReports to: Product Lead, Integrations\nLocation: Remote\nLevel: Mid\n\n\n\n\nAbout Kota\n\nKota is making insurance and retirement benefits as accessible as modern software. We do this across the Kota Platform, the world's first fully integrated benefits platform, and Kota E"
-  },
-  {
-   "source": "himalayas",
-   "company": "SECFORCE",
-   "title": "Full-Stack Developer",
-   "url": "https://himalayas.app/companies/secforce/jobs/full-stack-developer?utm_source=api",
-   "location": "Greece, Italy, Malta, Poland, Spain, United Kingdom",
-   "remote": true,
-   "posted": "2026-12-20",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Greece, Italy, Malta, Poland, Spain, United Kingdom\"",
-   "role": "Full-Stack Engineer",
-   "level": "mid",
-   "score": 93,
-   "reasons": [
-    "skills: typescript, docker, python, agents, ci/cd, agentic",
-    "asks for 3+ years",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-20",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/secforce/jobs/full-stack-developer",
-   "snippet": "Join the Rebel Alliance: Full-Stack Developer Needed to Guide Our Cyber Warriors! Are you passionate about a role in the Cybersecurity industry? SECFORCE is a dynamic penetration testing company, with a presence in London, Malta and other regions of Europe. We are here! Waiting for you! SECFORCE is looking for a Full-Stack Developer to join our awesome team in the UK, Malta, Greece, Italy, Spain or Poland. This is a "
   },
   {
    "source": "ashby",
