@@ -1,33 +1,36 @@
-# Job radar, 2026-12-20
+# Job radar, 2026-12-21
 
-**2 new** matching jobs today (128 open in total). Top 2 new ones below.
+**5 new** matching jobs today (128 open in total). Top 5 new ones below.
 
 Full list and application tracker: https://Alextryfg.github.io/remote-job-radar/
 
 | Score | Role | Job | Company | Open to | Why |
 |---|---|---|---|---|---|
-| 81 | Full-Stack Engineer | [Product Engineer](https://himalayas.app/companies/birda/jobs/product-engineer?utm_source=api) | Birda | Europe | skills: typescript; posted this week |
-| 79 | Java Backend Engineer | [Software Engineer / Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api) | Xperteez Technology | Worldwide | skills: java, typescript, python; contract or part-time possible |
+| 87 | Java Backend Engineer | [Backend Engineer - Integration Platform](https://himalayas.app/companies/blp-digital-ag/jobs/backend-engineer-integration-platform-427535004?utm_source=api) | BLP Digital AG | Europe | skills: docker, agents, ci/cd, oracle, agentic, cloud; asks for 3+ years |
+| 84 | Java Backend Engineer | [Software Engineer](https://himalayas.app/companies/blp-digital-ag/jobs/software-engineer?utm_source=api) | BLP Digital AG | Europe | skills: azure, docker, ci/cd, agentic, cloud; asks for 3+ years |
+| 79 | Java Backend Engineer | [Field Application Engineer AI-Infrastructure (EMEA)](https://jobs.ashbyhq.com/axelera/ee981985-d6be-44c6-a9c9-d403de5f70b0) | Axelera | Europe | skills: python, rag, llm, openai, agentic, cloud; asks for 5+ years |
+| 67 | AI / LLM Engineer | [LLM Engineer — Post-Training (Remote - Spain)](https://jobs.ashbyhq.com/everai/8295fc93-2131-42ab-9c87-5426e461d609) | Everai | Spain | skills: python, llm, claude; asks for 10+ years |
+| 66 | Java Backend Engineer | [Network Deployment & Integration Engineer](https://himalayas.app/companies/wire-it/jobs/network-deployment-integration-engineer?utm_source=api) | WIRE IT | Europe | skills: docker, cloud; asks for 5+ years |
 
 ## Today's funnel
 
-- 33,778 postings collected
-- 31,685 not one of your roles
-- 369 US-only, 381 other regions, 1,165 not remote
-- 34 from agencies, 16 duplicates, 0 below the score cut-off
+- 33,674 postings collected
+- 31,571 not one of your roles
+- 363 US-only, 380 other regions, 1,181 not remote
+- 39 from agencies, 11 duplicates, 1 below the score cut-off
 - **128 matches**
 
 ## Sources
 
-- greenhouse: ok, 14,067 fetched, 12 matched (159 of 159 boards answered, 8 no longer exist)
-- lever: ok, 1,475 fetched, 0 matched (15 of 15 boards answered)
-- ashby: ok, 14,121 fetched, 82 matched (423 of 423 boards answered, 10 no longer exist)
-- smartrecruiters: ok, 116 fetched, 0 matched (13 of 13 boards answered)
-- himalayas: ok, 2,000 fetched, 2 matched (newest 2,000 listings (100 pages))
+- greenhouse: ok, 14,030 fetched, 12 matched (159 of 159 boards answered, 8 no longer exist)
+- lever: ok, 1,464 fetched, 0 matched (15 of 15 boards answered)
+- ashby: ok, 14,072 fetched, 83 matched (423 of 423 boards answered, 10 no longer exist)
+- smartrecruiters: ok, 113 fetched, 0 matched (13 of 13 boards answered)
+- himalayas: ok, 2,000 fetched, 3 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 99 fetched, 0 matched
-- remotive: ok, 14 fetched, 1 matched
+- remotive: ok, 13 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 4 matched
-- jobicy: ok, 116 fetched, 1 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,500 fetched, 2 matched (newest 1,500 listings (5 pages))
+- jobicy: ok, 113 fetched, 1 matched (regions: europe, emea, anywhere)
+- arbeitnow: ok, 1,500 fetched, 0 matched (newest 1,500 listings (5 pages))
 - workingnomads: ok, 38 fetched, 0 matched
 - hackernews: ok, 132 fetched, 24 matched (Ask HN: Who is hiring? (December 2026))
