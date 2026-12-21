@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-21T15:38:31+00:00",
+ "generated_at": "2026-12-21T19:59:17+00:00",
  "date": "2026-12-21",
- "new_today": 5,
+ "new_today": 1,
  "first_run": false,
  "funnel": {
-  "collected": 33674,
-  "agency": 39,
-  "not_remote": 1181,
-  "us_only": 363,
-  "other_region": 380,
-  "role_mismatch": 31571,
+  "collected": 33620,
+  "agency": 36,
+  "not_remote": 1178,
+  "us_only": 362,
+  "other_region": 379,
+  "role_mismatch": 31524,
   "low_score": 1,
   "duplicate": 11,
-  "matched": 128
+  "matched": 129
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14030,
+   "fetched": 14002,
    "matched": 12,
    "detail": "159 of 159 boards answered, 8 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1464,
+   "fetched": 1462,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14072,
+   "fetched": 14049,
    "matched": 83,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -45,7 +45,7 @@
   {
    "name": "smartrecruiters",
    "ok": true,
-   "fetched": 113,
+   "fetched": 112,
    "matched": 0,
    "detail": "13 of 13 boards answered",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 3,
+   "matched": 4,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -101,7 +101,7 @@
   {
    "name": "workingnomads",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "matched": 0,
    "detail": "",
    "error": ""
@@ -109,7 +109,7 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 132,
+   "fetched": 131,
    "matched": 24,
    "detail": "Ask HN: Who is hiring? (December 2026)",
    "error": ""
@@ -1196,6 +1196,37 @@
    "llm_min_years": -1,
    "id": "ashby:alan:db5dd7b8-0468-4dfc-87ac-03337bf1a674",
    "snippet": "HEALTH CAN’T WAIT. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something"
+  },
+  {
+   "source": "himalayas",
+   "company": "Allot",
+   "title": "Software Engineer – Linux Systems & Cloud Platform",
+   "url": "https://himalayas.app/companies/allot/jobs/software-engineer-linux-systems-cloud-platform?utm_source=api",
+   "location": "Spain",
+   "remote": true,
+   "posted": "2026-12-21",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Spain\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 74,
+   "reasons": [
+    "skills: azure, python, cloud",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-21",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/allot/jobs/software-engineer-linux-systems-cloud-platform",
+   "snippet": "Description R&D | Spain | Full time Position: Software Engineer – Linux Systems & Cloud Platform Engineering Who we are: Allot is an established industry leader in network intelligence and security solutions for service providers and enterprises around the world. We believe in giving our Tier 1 customers around the world real value by offering them cutting-edge solutions that make their networks smarter and their use"
   },
   {
    "source": "hackernews",
