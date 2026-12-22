@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-22T14:13:57+00:00",
+ "generated_at": "2026-12-22T17:44:20+00:00",
  "date": "2026-12-22",
- "new_today": 11,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 33632,
+  "collected": 33616,
   "agency": 27,
-  "not_remote": 1183,
-  "us_only": 386,
-  "other_region": 428,
-  "role_mismatch": 31460,
+  "not_remote": 1187,
+  "us_only": 385,
+  "other_region": 417,
+  "role_mismatch": 31453,
   "low_score": 0,
-  "duplicate": 11,
+  "duplicate": 10,
   "matched": 137
  },
  "llm": {
@@ -21,15 +21,15 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 14020,
+   "fetched": 14011,
    "matched": 12,
-   "detail": "159 of 159 boards answered, 8 no longer exist",
+   "detail": "159 of 159 boards answered, 9 no longer exist",
    "error": ""
   },
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1473,
+   "fetched": 1461,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 14030,
+   "fetched": 14035,
    "matched": 85,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 7,
+   "matched": 6,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -86,7 +86,7 @@
    "name": "jobicy",
    "ok": true,
    "fetched": 115,
-   "matched": 4,
+   "matched": 5,
    "detail": "regions: europe, emea, anywhere",
    "error": ""
   },
@@ -1694,38 +1694,6 @@
    "snippet": "HEALTH CAN’T WAIT. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something"
   },
   {
-   "source": "himalayas",
-   "company": "Allot",
-   "title": "Real-Time Software Engineer",
-   "url": "https://himalayas.app/companies/allot/jobs/real-time-software-engineer?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted": "2026-12-21",
-   "employment_type": "Full Time",
-   "salary": "",
-   "eligibility": "finland",
-   "eligibility_reason": "location \"Spain\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 71,
-   "reasons": [
-    "skills: docker, python",
-    "asks for 3+ years",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-22",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/allot/jobs/real-time-software-engineer",
-   "snippet": "Description Real-Time Software Engineer Allot Ltd. (NASDAQ: ALLT, TASE: ALLT) is an established industry leader in network intelligence and security solutions for service providers and enterprises worldwide. We believe in delivering real value to our Tier 1 customers around the world by providing them with cutting-edge solutions that make their networks smarter and their users more secure. At Allot , you will have th"
-  },
-  {
    "source": "hackernews",
    "company": "AREO",
    "title": "AREO | Remote (EU) and On-Site in Bremen, Germany | Full-Time | Equity | Roles: Engineering Manager (Ruby on Rails), Robotics Engineer",
@@ -2621,6 +2589,38 @@
    "llm_min_years": -1,
    "id": "ashby:constructor:1f556e58-acd7-4135-9307-b1fbc5baae85",
    "snippet": "Launched in 2019, Constructor is an AI-first ecommerce search and discovery platform that helps shoppers find the right products at the right time and enables leading global e-commerce brands to drive meaningful revenue and conversion gains.\n\nAs an Integration Engineer, you will improve the e-commerce experience for hundreds of millions of users across the world by serving as the technical advisor to e-commerce compa"
+  },
+  {
+   "source": "jobicy",
+   "company": "ecosio",
+   "title": "Test Automation Engineer (f/m/d)",
+   "url": "https://jobicy.com/jobs/170509-test-automation-engineer-f-m-d-2",
+   "location": "Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, UK",
+   "remote": true,
+   "posted": "2026-12-22",
+   "employment_type": "Full-Time",
+   "salary": "",
+   "eligibility": "europe",
+   "eligibility_reason": "Home country is one of several countries listed: \"Austria, Croatia, Germany, Hungary, Italy, Portugal, Spain, \"",
+   "role": "Forward Deployed / Solutions Engineer",
+   "level": "mid",
+   "score": 66,
+   "reasons": [
+    "skills: java, spring, docker",
+    "contract or part-time possible",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-12",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "jobicy:170509",
+   "snippet": "ecosio is a fast-growing, innovative service company and a leading provider of B2B integration, specialising in electronic data interchange (EDI), Web EDI and e-invoicing. ecosio is part of Vertex, Inc., a leading global provider of indirect tax solutions listed on Nasdaq (VERX). Our brand slogan is Connections That Work as we believe strong connections are central to successful business relationships - both external"
   },
   {
    "source": "ashby",
