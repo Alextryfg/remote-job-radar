@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-24T14:01:01+00:00",
+ "generated_at": "2026-12-24T17:28:48+00:00",
  "date": "2026-12-24",
- "new_today": 8,
+ "new_today": 4,
  "first_run": false,
  "funnel": {
-  "collected": 33500,
-  "agency": 22,
-  "not_remote": 1190,
-  "us_only": 369,
-  "other_region": 372,
-  "role_mismatch": 31399,
+  "collected": 33508,
+  "agency": 26,
+  "not_remote": 1195,
+  "us_only": 367,
+  "other_region": 366,
+  "role_mismatch": 31403,
   "low_score": 0,
   "duplicate": 12,
-  "matched": 136
+  "matched": 139
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 13931,
+   "fetched": 13932,
    "matched": 12,
    "detail": "159 of 159 boards answered, 9 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1468,
+   "fetched": 1470,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,8 +37,8 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 13992,
-   "matched": 83,
+   "fetched": 13998,
+   "matched": 85,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
   },
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 9,
+   "matched": 10,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -109,7 +109,7 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 130,
+   "fetched": 129,
    "matched": 24,
    "detail": "Ask HN: Who is hiring? (December 2026)",
    "error": ""
@@ -1474,8 +1474,40 @@
   },
   {
    "source": "ashby",
+   "company": "Fundamental",
+   "title": "Software Engineer, ML",
+   "url": "https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b",
+   "location": "Barcelona, Spain; EU, Remote",
+   "remote": true,
+   "posted": "2026-12-24",
+   "employment_type": "FullTime",
+   "salary": "",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Barcelona, Spain; EU, Remote\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 73,
+   "reasons": [
+    "skills: python, agents, ci/cd, agentic, cloud",
+    "asks for 5+ years",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-24",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "ashby:fundamental:55d5992b-a51d-46a8-b872-a3c00a9bba9b",
+   "snippet": "ABOUT FUNDAMENTAL\n\nFundamental is an AI research lab pioneering the future of enterprise decision-making. Our flagship model, NEXUS is the world's most powerful Large Tabular Model (LTM) - purpose-built for the structured records that contain trillions of dollars in business value. With $275m in funding from leading investors and trusted by Fortune 100 companies, Fundamental is giving businesses the Power to Predict."
+  },
+  {
+   "source": "ashby",
    "company": "Joko",
-   "title": "Platform Engineer",
+   "title": "Software Engineer, Platform",
    "url": "https://jobs.ashbyhq.com/joko/d687c763-2eb5-4a76-991a-7fef251b65ce",
    "location": "Paris; France; Barcelona",
    "remote": true,
@@ -1492,7 +1524,7 @@
     "asks for 5+ years",
     "pays well (€80K – €160K • Offers Equity)"
    ],
-   "first_seen": "2026-12-15",
+   "first_seen": "2026-12-24",
    "language": "en",
    "variants": 1,
    "llm_status": "",
@@ -1875,6 +1907,38 @@
    "llm_min_years": -1,
    "id": "ashby:everai:6f9797f8-0768-4cf5-8112-7c8fe213f652",
    "snippet": "OUR VISION & PRODUCTS\n\n🚀 EverAI — Building the Future of AI Companionship\n\nOne of the Top Largest & Fastest-Growing AI Companies in the World\n\n60 Million Users in 3 years — Help Us Reach 100M first, 500M next\n\n\n\nAt EverAI, we’re shaping what it means to connect with AI. With 60 million users and counting, we're not just building products — we're creating entirely new categories.\n\nOur flagship product is the world’s l"
+  },
+  {
+   "source": "ashby",
+   "company": "Joko",
+   "title": "Software Engineer, Product Security",
+   "url": "https://jobs.ashbyhq.com/joko/7f74d68e-66ba-4605-81ad-ac1f77dc10ae",
+   "location": "Paris; France; Barcelona",
+   "remote": true,
+   "posted": "2026-12-14",
+   "employment_type": "FullTime",
+   "salary": "€80K – €160K • Offers Equity",
+   "eligibility": "finland",
+   "eligibility_reason": "location \"Paris; France; Barcelona\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 70,
+   "reasons": [
+    "skills: typescript, agents",
+    "asks for 5+ years",
+    "pays well (€80K – €160K • Offers Equity)"
+   ],
+   "first_seen": "2026-12-24",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "ashby:joko:7f74d68e-66ba-4605-81ad-ac1f77dc10ae",
+   "snippet": "At Joko, our mission is to help consumers save time and money when shopping online or in-store. \n\nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \n\nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make sh"
   },
   {
    "source": "himalayas",
@@ -3471,6 +3535,38 @@
    "llm_min_years": -1,
    "id": "ashby:blp-digital:95e7e3a9-8f14-428b-9d66-afa5d36c8d43",
    "snippet": "Join BLP and help make the world’s business processes autonomous.\n\nBLP is the AI company that makes business processes autonomous. The BLP Agentic AI Platform runs processes such as accounts payable from document arrival to ERP posting, so the same team can handle five to ten times the volume. Most AI never makes it past the pilot. Ours runs the processes of 600+ companies in more than 42 countries every day, from mi"
+  },
+  {
+   "source": "himalayas",
+   "company": "Revercorp Nigeria Ltd",
+   "title": "Software Engineer (Mobile)",
+   "url": "https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile?utm_source=api",
+   "location": "Worldwide",
+   "remote": true,
+   "posted": "2026-12-24",
+   "employment_type": "Full Time",
+   "salary": "",
+   "eligibility": "worldwide",
+   "eligibility_reason": "location \"Worldwide\"",
+   "role": "Java Backend Engineer",
+   "level": "mid",
+   "score": 60,
+   "reasons": [
+    "skills: ci/cd",
+    "asks for 8+ years",
+    "posted this week"
+   ],
+   "first_seen": "2026-12-24",
+   "language": "en",
+   "variants": 1,
+   "llm_status": "",
+   "llm_summary": "",
+   "rule_eligibility": "",
+   "llm_employment": "",
+   "llm_languages": [],
+   "llm_min_years": -1,
+   "id": "himalayas:https://himalayas.app/companies/revercorp-nigeria-ltd/jobs/software-engineer-mobile",
+   "snippet": "This is a remote position. Cross-Platform Build and maintain applications using React Native or equivalent frameworks. Develop reusable cross-platform components. Integrate native Android functionality into cross-platform applications. Develop native modules where platform-specific functionality is required. Manage platform-specific behaviour. Maintain consistency between native and cross-platform components. Applica"
   },
   {
    "source": "ashby",
