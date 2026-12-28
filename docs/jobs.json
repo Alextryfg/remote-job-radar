@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-12-28T16:51:47+00:00",
+ "generated_at": "2026-12-28T21:12:56+00:00",
  "date": "2026-12-28",
- "new_today": 9,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 33395,
-  "agency": 27,
-  "not_remote": 1148,
-  "us_only": 371,
-  "other_region": 360,
-  "role_mismatch": 31341,
+  "collected": 33401,
+  "agency": 25,
+  "not_remote": 1146,
+  "us_only": 373,
+  "other_region": 368,
+  "role_mismatch": 31339,
   "low_score": 0,
-  "duplicate": 9,
+  "duplicate": 11,
   "matched": 139
  },
  "llm": {
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 13875,
+   "fetched": 13893,
    "matched": 11,
    "detail": "159 of 159 boards answered, 9 no longer exist",
    "error": ""
@@ -29,7 +29,7 @@
   {
    "name": "lever",
    "ok": true,
-   "fetched": 1467,
+   "fetched": 1466,
    "matched": 0,
    "detail": "15 of 15 boards answered",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 13970,
+   "fetched": 13961,
    "matched": 90,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -93,9 +93,9 @@
   {
    "name": "arbeitnow",
    "ok": true,
-   "fetched": 1486,
+   "fetched": 1485,
    "matched": 1,
-   "detail": "newest 1,486 listings (5 pages)",
+   "detail": "newest 1,485 listings (5 pages)",
    "error": ""
   },
   {
@@ -109,7 +109,7 @@
   {
    "name": "hackernews",
    "ok": true,
-   "fetched": 129,
+   "fetched": 128,
    "matched": 24,
    "detail": "Ask HN: Who is hiring? (December 2026)",
    "error": ""

@@ -18,23 +18,23 @@ Full list and application tracker: https://Alextryfg.github.io/remote-job-radar/
 
 ## Today's funnel
 
-- 33,395 postings collected
-- 31,341 not one of your roles
-- 371 US-only, 360 other regions, 1,148 not remote
-- 27 from agencies, 9 duplicates, 0 below the score cut-off
+- 33,401 postings collected
+- 31,339 not one of your roles
+- 373 US-only, 368 other regions, 1,146 not remote
+- 25 from agencies, 11 duplicates, 0 below the score cut-off
 - **139 matches**
 
 ## Sources
 
-- greenhouse: ok, 13,875 fetched, 11 matched (159 of 159 boards answered, 9 no longer exist)
-- lever: ok, 1,467 fetched, 0 matched (15 of 15 boards answered)
-- ashby: ok, 13,970 fetched, 90 matched (423 of 423 boards answered, 10 no longer exist)
+- greenhouse: ok, 13,893 fetched, 11 matched (159 of 159 boards answered, 9 no longer exist)
+- lever: ok, 1,466 fetched, 0 matched (15 of 15 boards answered)
+- ashby: ok, 13,961 fetched, 90 matched (423 of 423 boards answered, 10 no longer exist)
 - smartrecruiters: ok, 112 fetched, 2 matched (13 of 13 boards answered)
 - himalayas: ok, 2,000 fetched, 4 matched (newest 2,000 listings (100 pages))
 - remoteok: ok, 100 fetched, 0 matched
 - remotive: ok, 10 fetched, 1 matched
 - weworkremotely: ok, 100 fetched, 4 matched
 - jobicy: ok, 112 fetched, 2 matched (regions: europe, emea, anywhere)
-- arbeitnow: ok, 1,486 fetched, 1 matched (newest 1,486 listings (5 pages))
+- arbeitnow: ok, 1,485 fetched, 1 matched (newest 1,485 listings (5 pages))
 - workingnomads: ok, 34 fetched, 0 matched
-- hackernews: ok, 129 fetched, 24 matched (Ask HN: Who is hiring? (December 2026))
+- hackernews: ok, 128 fetched, 24 matched (Ask HN: Who is hiring? (December 2026))
