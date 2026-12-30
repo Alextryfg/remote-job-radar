@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-30T14:28:43+00:00",
+ "generated_at": "2026-12-30T18:07:38+00:00",
  "date": "2026-12-30",
- "new_today": 6,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 33250,
-  "agency": 38,
-  "not_remote": 1147,
-  "us_only": 367,
-  "other_region": 389,
-  "role_mismatch": 31161,
+  "collected": 33189,
+  "agency": 42,
+  "not_remote": 1152,
+  "us_only": 365,
+  "other_region": 386,
+  "role_mismatch": 31099,
   "low_score": 0,
-  "duplicate": 9,
-  "matched": 139
+  "duplicate": 8,
+  "matched": 137
  },
  "llm": {
   "enabled": false
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 13834,
+   "fetched": 13811,
    "matched": 11,
    "detail": "159 of 159 boards answered, 9 no longer exist",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 13921,
+   "fetched": 13907,
    "matched": 90,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -54,7 +54,7 @@
    "name": "himalayas",
    "ok": true,
    "fetched": 2000,
-   "matched": 7,
+   "matched": 5,
    "detail": "newest 2,000 listings (100 pages)",
    "error": ""
   },
@@ -85,7 +85,7 @@
   {
    "name": "jobicy",
    "ok": true,
-   "fetched": 106,
+   "fetched": 104,
    "matched": 1,
    "detail": "regions: europe, emea, anywhere",
    "error": ""
@@ -93,9 +93,9 @@
   {
    "name": "arbeitnow",
    "ok": true,
-   "fetched": 1442,
+   "fetched": 1420,
    "matched": 0,
-   "detail": "newest 1,442 listings (5 pages)",
+   "detail": "newest 1,420 listings (5 pages)",
    "error": ""
   },
   {
@@ -853,39 +853,6 @@
    "llm_min_years": -1,
    "id": "ashby:alan:14729a35-9c9f-479e-860b-3d6c1348a2b0",
    "snippet": "HEALTH CAN’T WAIT. \n\nNot for symptoms to get worse. Not for a six‑month appointment. Not for a system to catch up. But that’s exactly how healthcare works today. You wait, until you can’t.\n\nAlan exists to end the wait.\n\nHealth is a universal right, and we believe this right can only become real when it’s coupled with prevention. We need to stop treating health as something we repair and start treating it as something"
-  },
-  {
-   "source": "himalayas",
-   "company": "Flying Bisons",
-   "title": "Freelance Backend Developer",
-   "url": "https://himalayas.app/companies/flying-bisons/jobs/freelance-backend-developer?utm_source=api",
-   "location": "Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria, Azerbaijan, Bahrain, Belarus, Belgium, Benin, Bosnia and Herzegovina, Botswana, Bouvet Island, Bulgaria, Burkina Faso, Burundi, Cabo Verde, Cameroon, Central African Republic, Chad, Comoros, Congo, Congo, The Democratic Republic of the, Cook Islands, Croatia, Curaçao, Cyprus, Czechia, Côte d'Ivoire, Denmark, Djibouti, Egypt, Equatorial Guinea, Eritrea, Estonia, Eswatini, Ethiopia, Faroe Islands, Finland, France, French Guiana, French Southern Territories, Gabon, Gambia, Georgia, Germany, Ghana, Gibraltar, Greece, Greenland, Guadeloupe, Guernsey, Guinea, Guinea-Bissau, Heard Island and McDonald Islands, Holy See (Vatican City State), Hungary, Iceland, Iran, Iraq, Ireland, Isle of Man, Israel, Italy, Jersey, Jordan, Kazakhstan, Kenya, Kosovo, Kuwait, Kyrgyzstan, Latvia, Lebanon, Lesotho, Liberia, Libya, Liechtenstein, Lithuania, Luxembourg, Madagascar, Malawi, Mali, Malta, Martinique, Mauritania, Mauritius, Mayotte, Moldova, Monaco, Montenegro, Morocco, Mozambique, Namibia, Netherlands, Niger, Nigeria, North Macedonia, Norway, Oman, Palestine, State of, Poland, Portugal, Qatar, Romania, Rwanda, Réunion, Saint Barthélemy, Saint Helena, Ascension and Tristan da Cunha, Saint Martin (French part), Saint Pierre and Miquelon, San Marino, Sao Tome and Principe, Saudi Arabia, Senegal, Serbia, Seychelles, Sierra Leone, Sint Maarten (Dutch part), Slovakia, Slovenia, Somalia, South Africa, South Sudan, Spain, Sudan, Svalbard and Jan Mayen, Sweden, Switzerland, Syrian Arab Republic, Tajikistan, Tanzania, Togo, Tunisia, Turkey, Turkmenistan, Uganda, Ukraine, United Arab Emirates, United Kingdom, Uzbekistan, Western Sahara, Yemen, Zambia, Zimbabwe, Åland Islands",
-   "remote": true,
-   "posted": "2026-12-29",
-   "employment_type": "Contractor",
-   "salary": "",
-   "eligibility": "europe",
-   "eligibility_reason": "Home country is one of several countries listed: \"Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, \"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 79,
-   "reasons": [
-    "skills: docker, cloud",
-    "asks for 2+ years",
-    "contract or part-time possible",
-    "posted this week"
-   ],
-   "first_seen": "2026-12-30",
-   "language": "en",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/flying-bisons/jobs/freelance-backend-developer",
-   "snippet": "Flying Bisons is a leading Digital Consulting & Delivery company based in the heart of Europe, Warsaw. Our mission is to help our clients to Unleash Digital Potential™. We discover, define, design, and develop world-class digital products that drive business results for our clients, shaping digital experiences for millions of people around the world. We stand out due to our end-to-end process that allows us to approa"
   },
   {
    "source": "hackernews",
@@ -2183,39 +2150,6 @@
    "llm_min_years": -1,
    "id": "ashby:fundamental:84d5507b-4f39-4fa9-918d-e2279c7a172a",
    "snippet": "ABOUT FUNDAMENTAL\n\nFundamental is an AI research lab pioneering the future of enterprise decision-making. Our flagship model, NEXUS is the world's most powerful Large Tabular Model (LTM) - purpose-built for the structured records that contain trillions of dollars in business value. With $275m in funding from leading investors and trusted by Fortune 100 companies, Fundamental is giving businesses the Power to Predict."
-  },
-  {
-   "source": "himalayas",
-   "company": "knowmad mood",
-   "title": "Java Software Engineer + Inglés (100% teletrabajo)",
-   "url": "https://himalayas.app/companies/buzzmn/jobs/java-software-engineer-ingles-100-teletrabajo-7353536888?utm_source=api",
-   "location": "Spain",
-   "remote": true,
-   "posted": "2026-12-29",
-   "employment_type": "Full Time",
-   "salary": "EUR 40,000-49,000",
-   "eligibility": "finland",
-   "eligibility_reason": "location \"Spain\"",
-   "role": "Java Backend Engineer",
-   "level": "mid",
-   "score": 68,
-   "reasons": [
-    "skills: java, spring boot, spring, ci/cd",
-    "posted this week",
-    "salary published (EUR 40,000-49,000)",
-    "posting is not in English"
-   ],
-   "first_seen": "2026-12-17",
-   "language": "other",
-   "variants": 1,
-   "llm_status": "",
-   "llm_summary": "",
-   "rule_eligibility": "",
-   "llm_employment": "",
-   "llm_languages": [],
-   "llm_min_years": -1,
-   "id": "himalayas:https://himalayas.app/companies/buzzmn/jobs/java-software-engineer-ingles-100-teletrabajo-7353536888",
-   "snippet": "We are knowmad mood ! Somos una compañía líder en transformación digital, en constante evolución y a la vanguardia de la tecnología. Nacimos para provocar un cambio real a través de la innovación y el desarrollo sostenible, con la misión de aportar valor a los clientes e impulsar nuestro talento. Formado por más de 3.000 personas creativas, digitales e innovadoras conectadas a un propósito y capaces de generar conexi"
   },
   {
    "source": "hackernews",
