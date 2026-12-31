@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-31T14:40:52+00:00",
+ "generated_at": "2026-12-31T18:16:36+00:00",
  "date": "2026-12-31",
- "new_today": 1,
+ "new_today": 0,
  "first_run": false,
  "funnel": {
-  "collected": 33045,
+  "collected": 33046,
   "agency": 53,
-  "not_remote": 1154,
+  "not_remote": 1153,
   "us_only": 347,
-  "other_region": 364,
-  "role_mismatch": 30986,
+  "other_region": 362,
+  "role_mismatch": 30990,
   "low_score": 2,
   "duplicate": 7,
   "matched": 132
@@ -21,7 +21,7 @@
   {
    "name": "greenhouse",
    "ok": true,
-   "fetched": 13781,
+   "fetched": 13780,
    "matched": 11,
    "detail": "159 of 159 boards answered, 9 no longer exist",
    "error": ""
@@ -37,7 +37,7 @@
   {
    "name": "ashby",
    "ok": true,
-   "fetched": 13847,
+   "fetched": 13853,
    "matched": 91,
    "detail": "423 of 423 boards answered, 10 no longer exist",
    "error": ""
@@ -93,9 +93,9 @@
   {
    "name": "arbeitnow",
    "ok": true,
-   "fetched": 1373,
+   "fetched": 1369,
    "matched": 0,
-   "detail": "newest 1,373 listings (5 pages)",
+   "detail": "newest 1,369 listings (5 pages)",
    "error": ""
   },
   {
